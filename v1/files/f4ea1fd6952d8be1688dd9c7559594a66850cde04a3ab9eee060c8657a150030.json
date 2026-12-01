@@ -1,0 +1,7692 @@
+{
+  "rows": [
+    {
+      "acceptedMoves": [],
+      "name": "Sneasler",
+      "set": {
+        "ability": "Unburden",
+        "item": "Psychic Seed",
+        "moves": [
+          "Close Combat",
+          "Dire Claw",
+          "Rock Slide",
+          "Throat Chop"
+        ],
+        "name": "Sneasler",
+        "nature": "Adamant",
+        "sps": {
+          "at": 32,
+          "df": 0,
+          "hp": 2,
+          "sa": 0,
+          "sd": 0,
+          "sp": 32
+        }
+      },
+      "species": "Sneasler",
+      "state": "approved"
+    },
+    {
+      "acceptedMoves": [],
+      "name": "Rillaboom",
+      "set": {
+        "ability": "Grassy Surge",
+        "item": "Miracle Seed",
+        "moves": [
+          "Grassy Glide",
+          "Wood Hammer",
+          "High Horsepower",
+          "U-turn"
+        ],
+        "name": "Rillaboom",
+        "nature": "Adamant",
+        "sps": {
+          "at": 32,
+          "df": 0,
+          "hp": 32,
+          "sa": 0,
+          "sd": 2,
+          "sp": 0
+        }
+      },
+      "species": "Rillaboom",
+      "state": "approved"
+    },
+    {
+      "acceptedMoves": [],
+      "name": "Incineroar",
+      "set": {
+        "ability": "Intimidate",
+        "item": "Sitrus Berry",
+        "moves": [
+          "Flare Blitz",
+          "Darkest Lariat",
+          "Throat Chop",
+          "Close Combat"
+        ],
+        "name": "Incineroar",
+        "nature": "Careful",
+        "sps": {
+          "at": 0,
+          "df": 14,
+          "hp": 32,
+          "sa": 0,
+          "sd": 20,
+          "sp": 0
+        }
+      },
+      "species": "Incineroar",
+      "state": "approved"
+    },
+    {
+      "acceptedMoves": [],
+      "name": "Kingambit",
+      "set": {
+        "ability": "Defiant",
+        "item": "Life Orb",
+        "moves": [
+          "Kowtow Cleave",
+          "Sucker Punch",
+          "Iron Head",
+          "Low Kick"
+        ],
+        "name": "Kingambit",
+        "nature": "Adamant",
+        "sps": {
+          "at": 32,
+          "df": 0,
+          "hp": 32,
+          "sa": 0,
+          "sd": 2,
+          "sp": 0
+        }
+      },
+      "species": "Kingambit",
+      "state": "approved"
+    },
+    {
+      "acceptedMoves": [],
+      "name": "Indeedee-F",
+      "set": {
+        "ability": "Psychic Surge",
+        "item": "Rocky Helmet",
+        "moves": [
+          "Psychic",
+          "Terrain Pulse",
+          "Mystical Fire",
+          "Dazzling Gleam"
+        ],
+        "name": "Indeedee-F",
+        "nature": "Bold",
+        "sps": {
+          "at": 0,
+          "df": 32,
+          "hp": 32,
+          "sa": 0,
+          "sd": 2,
+          "sp": 0
+        }
+      },
+      "species": "Indeedee-F",
+      "state": "approved"
+    },
+    {
+      "acceptedMoves": [],
+      "name": "Charizard-Mega-Y",
+      "set": {
+        "item": "Charizardite Y",
+        "moves": [
+          "Heat Wave",
+          "Weather Ball",
+          "Solar Beam",
+          "Ancient Power"
+        ],
+        "name": "Charizard-Mega-Y",
+        "nature": "Modest",
+        "sps": {
+          "at": 0,
+          "df": 0,
+          "hp": 2,
+          "sa": 32,
+          "sd": 0,
+          "sp": 32
+        }
+      },
+      "species": "Charizard",
+      "state": "approved"
+    },
+    {
+      "acceptedMoves": [],
+      "name": "Basculegion",
+      "set": {
+        "ability": "Adaptability",
+        "item": "Life Orb",
+        "moves": [
+          "Last Respects",
+          "Wave Crash",
+          "Aqua Jet",
+          "Flip Turn"
+        ],
+        "name": "Basculegion",
+        "nature": "Jolly",
+        "sps": {
+          "at": 32,
+          "df": 0,
+          "hp": 2,
+          "sa": 0,
+          "sd": 0,
+          "sp": 32
+        }
+      },
+      "species": "Basculegion",
+      "state": "approved"
+    },
+    {
+      "acceptedMoves": [],
+      "name": "Farigiraf",
+      "set": {
+        "ability": "Armor Tail",
+        "item": "Sitrus Berry",
+        "moves": [
+          "Psychic",
+          "Thunderbolt",
+          "Hyper Voice",
+          "Grass Knot"
+        ],
+        "name": "Farigiraf",
+        "nature": "Calm",
+        "sps": {
+          "at": 0,
+          "df": 15,
+          "hp": 31,
+          "sa": 0,
+          "sd": 20,
+          "sp": 0
+        }
+      },
+      "species": "Farigiraf",
+      "state": "approved"
+    },
+    {
+      "acceptedMoves": [],
+      "name": "Garchomp",
+      "set": {
+        "ability": "Rough Skin",
+        "item": "Life Orb",
+        "moves": [
+          "Dragon Claw",
+          "Rock Slide",
+          "Earthquake",
+          "Stomping Tantrum"
+        ],
+        "name": "Garchomp",
+        "nature": "Jolly",
+        "sps": {
+          "at": 32,
+          "df": 0,
+          "hp": 2,
+          "sa": 0,
+          "sd": 0,
+          "sp": 32
+        }
+      },
+      "species": "Garchomp",
+      "state": "approved"
+    },
+    {
+      "acceptedMoves": [],
+      "name": "Whimsicott",
+      "set": {
+        "ability": "Prankster",
+        "item": "Fairy Feather",
+        "moves": [
+          "Moonblast",
+          "Energy Ball",
+          "Psychic",
+          "Dazzling Gleam"
+        ],
+        "name": "Whimsicott",
+        "nature": "Timid",
+        "sps": {
+          "at": 0,
+          "df": 0,
+          "hp": 2,
+          "sa": 32,
+          "sd": 0,
+          "sp": 32
+        }
+      },
+      "species": "Whimsicott",
+      "state": "approved"
+    },
+    {
+      "acceptedMoves": [],
+      "name": "Archaludon",
+      "set": {
+        "ability": "Stamina",
+        "item": "Leftovers",
+        "moves": [
+          "Electro Shot",
+          "Dragon Pulse",
+          "Flash Cannon",
+          "Aura Sphere"
+        ],
+        "name": "Archaludon",
+        "nature": "Calm",
+        "sps": {
+          "at": 0,
+          "df": 8,
+          "hp": 32,
+          "sa": 1,
+          "sd": 25,
+          "sp": 0
+        }
+      },
+      "species": "Archaludon",
+      "state": "approved"
+    },
+    {
+      "acceptedMoves": [],
+      "name": "Raichu-Mega-Y",
+      "set": {
+        "item": "Raichunite Y",
+        "moves": [
+          "Zap Cannon",
+          "Focus Blast",
+          "Volt Switch",
+          "Grass Knot"
+        ],
+        "name": "Raichu-Mega-Y",
+        "nature": "Timid",
+        "sps": {
+          "at": 0,
+          "df": 11,
+          "hp": 32,
+          "sa": 0,
+          "sd": 0,
+          "sp": 23
+        }
+      },
+      "species": "Raichu",
+      "state": "approved"
+    },
+    {
+      "acceptedMoves": [],
+      "name": "Pelipper",
+      "set": {
+        "ability": "Drizzle",
+        "item": "Sitrus Berry",
+        "moves": [
+          "Hurricane",
+          "Weather Ball",
+          "Muddy Water",
+          "Ice Beam"
+        ],
+        "name": "Pelipper",
+        "nature": "Bold",
+        "sps": {
+          "at": 0,
+          "df": 10,
+          "hp": 32,
+          "sa": 17,
+          "sd": 7,
+          "sp": 0
+        }
+      },
+      "species": "Pelipper",
+      "state": "approved"
+    },
+    {
+      "acceptedMoves": [],
+      "name": "Salamence-Mega",
+      "set": {
+        "item": "Salamencite",
+        "moves": [
+          "Hyper Voice",
+          "Draco Meteor",
+          "Flamethrower",
+          "Dragon Pulse"
+        ],
+        "name": "Salamence-Mega",
+        "nature": "Modest",
+        "sps": {
+          "at": 0,
+          "df": 0,
+          "hp": 2,
+          "sa": 32,
+          "sd": 0,
+          "sp": 32
+        }
+      },
+      "species": "Salamence",
+      "state": "approved"
+    },
+    {
+      "acceptedMoves": [],
+      "name": "Gholdengo",
+      "set": {
+        "ability": "Good as Gold",
+        "item": "Life Orb",
+        "moves": [
+          "Shadow Ball",
+          "Make It Rain",
+          "Power Gem",
+          "Thunderbolt"
+        ],
+        "name": "Gholdengo",
+        "nature": "Timid",
+        "sps": {
+          "at": 0,
+          "df": 0,
+          "hp": 2,
+          "sa": 32,
+          "sd": 0,
+          "sp": 32
+        }
+      },
+      "species": "Gholdengo",
+      "state": "approved"
+    },
+    {
+      "acceptedMoves": [],
+      "name": "Sinistcha",
+      "set": {
+        "ability": "Hospitality",
+        "item": "Sitrus Berry",
+        "moves": [
+          "Matcha Gotcha",
+          "Shadow Ball",
+          "Scald",
+          "Foul Play"
+        ],
+        "name": "Sinistcha",
+        "nature": "Bold",
+        "sps": {
+          "at": 0,
+          "df": 14,
+          "hp": 29,
+          "sa": 0,
+          "sd": 23,
+          "sp": 0
+        }
+      },
+      "species": "Sinistcha",
+      "state": "approved"
+    },
+    {
+      "acceptedMoves": [],
+      "name": "Milotic",
+      "set": {
+        "ability": "Competitive",
+        "item": "Leftovers",
+        "moves": [
+          "Scald",
+          "Ice Beam",
+          "Muddy Water",
+          "Icy Wind"
+        ],
+        "name": "Milotic",
+        "nature": "Calm",
+        "sps": {
+          "at": 0,
+          "df": 17,
+          "hp": 32,
+          "sa": 8,
+          "sd": 5,
+          "sp": 4
+        }
+      },
+      "species": "Milotic",
+      "state": "approved"
+    },
+    {
+      "acceptedMoves": [],
+      "name": "Floette-Mega",
+      "set": {
+        "item": "Floettite",
+        "moves": [
+          "Dazzling Gleam",
+          "Moonblast",
+          "Light of Ruin",
+          "Psychic"
+        ],
+        "name": "Floette-Mega",
+        "nature": "Timid",
+        "sps": {
+          "at": 0,
+          "df": 0,
+          "hp": 2,
+          "sa": 32,
+          "sd": 0,
+          "sp": 32
+        }
+      },
+      "species": "Floette-Eternal",
+      "state": "approved"
+    },
+    {
+      "acceptedMoves": [],
+      "name": "Staraptor-Mega",
+      "set": {
+        "item": "Staraptite",
+        "moves": [
+          "Close Combat",
+          "Brave Bird",
+          "Dual Wingbeat",
+          "Blaze Kick"
+        ],
+        "name": "Staraptor-Mega",
+        "nature": "Jolly",
+        "sps": {
+          "at": 1,
+          "df": 0,
+          "hp": 29,
+          "sa": 0,
+          "sd": 4,
+          "sp": 32
+        }
+      },
+      "species": "Staraptor",
+      "state": "approved"
+    },
+    {
+      "acceptedMoves": [],
+      "name": "Golisopod-Mega",
+      "set": {
+        "item": "Golisopite",
+        "moves": [
+          "Leech Life",
+          "Iron Head",
+          "Sucker Punch",
+          "Close Combat"
+        ],
+        "name": "Golisopod-Mega",
+        "nature": "Adamant",
+        "sps": {
+          "at": 32,
+          "df": 0,
+          "hp": 32,
+          "sa": 0,
+          "sd": 2,
+          "sp": 0
+        }
+      },
+      "species": "Golisopod",
+      "state": "approved"
+    }
+  ],
+  "sets": {
+    "Abomasnow": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Snow Warning",
+        "item": "Focus Sash",
+        "moves": [
+          "Blizzard",
+          "Giga Drain",
+          "Earth Power",
+          "Energy Ball"
+        ],
+        "name": "Abomasnow",
+        "nature": "Timid",
+        "sps": {
+          "at": 0,
+          "df": 0,
+          "hp": 2,
+          "sa": 32,
+          "sd": 0,
+          "sp": 32
+        }
+      },
+      "species": "Abomasnow"
+    },
+    "Aegislash": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Stance Change",
+        "item": "Life Orb",
+        "moves": [
+          "Poltergeist",
+          "Iron Head",
+          "Shadow Sneak",
+          "Close Combat"
+        ],
+        "name": "Aegislash",
+        "nature": "Adamant",
+        "sps": {
+          "at": 32,
+          "df": 0,
+          "hp": 32,
+          "sa": 0,
+          "sd": 2,
+          "sp": 0
+        }
+      },
+      "species": "Aegislash"
+    },
+    "Aegislash-Blade": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Stance Change",
+        "item": "Life Orb",
+        "moves": [
+          "Poltergeist",
+          "Iron Head",
+          "Shadow Sneak",
+          "Close Combat"
+        ],
+        "name": "Aegislash",
+        "nature": "Adamant",
+        "sps": {
+          "at": 32,
+          "df": 0,
+          "hp": 32,
+          "sa": 0,
+          "sd": 2,
+          "sp": 0
+        }
+      },
+      "species": "Aegislash-Blade"
+    },
+    "Aegislash-Shield": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Stance Change",
+        "item": "Life Orb",
+        "moves": [
+          "Poltergeist",
+          "Iron Head",
+          "Shadow Sneak",
+          "Close Combat"
+        ],
+        "name": "Aegislash",
+        "nature": "Adamant",
+        "sps": {
+          "at": 32,
+          "df": 0,
+          "hp": 32,
+          "sa": 0,
+          "sd": 2,
+          "sp": 0
+        }
+      },
+      "species": "Aegislash-Shield"
+    },
+    "Aerodactyl": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Unnerve",
+        "item": "Focus Sash",
+        "moves": [
+          "Rock Slide",
+          "Dual Wingbeat",
+          "Ice Fang",
+          "Psychic Fangs"
+        ],
+        "name": "Aerodactyl",
+        "nature": "Jolly",
+        "sps": {
+          "at": 32,
+          "df": 0,
+          "hp": 2,
+          "sa": 0,
+          "sd": 0,
+          "sp": 32
+        }
+      },
+      "species": "Aerodactyl"
+    },
+    "Alakazam": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Inner Focus",
+        "item": "Life Orb",
+        "moves": [
+          "Expanding Force",
+          "Psychic",
+          "Dazzling Gleam",
+          "Focus Blast"
+        ],
+        "name": "Alakazam",
+        "nature": "Timid",
+        "sps": {
+          "at": 0,
+          "df": 0,
+          "hp": 2,
+          "sa": 32,
+          "sd": 0,
+          "sp": 32
+        }
+      },
+      "species": "Alakazam"
+    },
+    "Alcremie": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Sweet Veil",
+        "item": "Rocky Helmet",
+        "moves": [
+          "Dazzling Gleam",
+          "Mystical Fire",
+          "Alluring Voice",
+          "Draining Kiss"
+        ],
+        "name": "Alcremie",
+        "nature": "Bold",
+        "sps": {
+          "at": 0,
+          "df": 32,
+          "hp": 32,
+          "sa": 0,
+          "sd": 2,
+          "sp": 0
+        }
+      },
+      "species": "Alcremie"
+    },
+    "Altaria": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Cloud Nine",
+        "item": "Haban Berry",
+        "moves": [
+          "Ice Beam",
+          "Draco Meteor",
+          "Fire Spin",
+          "Moonblast"
+        ],
+        "name": "Altaria",
+        "nature": "Timid",
+        "sps": {
+          "at": 0,
+          "df": 5,
+          "hp": 32,
+          "sa": 0,
+          "sd": 0,
+          "sp": 29
+        }
+      },
+      "species": "Altaria"
+    },
+    "Annihilape": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Defiant",
+        "item": "Choice Scarf",
+        "moves": [
+          "Close Combat",
+          "Rage Fist",
+          "Drain Punch",
+          "Ice Punch"
+        ],
+        "name": "Annihilape",
+        "nature": "Jolly",
+        "sps": {
+          "at": 32,
+          "df": 0,
+          "hp": 2,
+          "sa": 0,
+          "sd": 0,
+          "sp": 32
+        }
+      },
+      "species": "Annihilape"
+    },
+    "Araquanid": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Water Bubble",
+        "item": "Mystic Water",
+        "moves": [
+          "Liquidation",
+          "Leech Life",
+          "Mirror Coat",
+          "Poison Jab"
+        ],
+        "name": "Araquanid",
+        "nature": "Brave",
+        "sps": {
+          "at": 32,
+          "df": 2,
+          "hp": 32,
+          "sa": 0,
+          "sd": 0,
+          "sp": 0
+        }
+      },
+      "species": "Araquanid"
+    },
+    "Arboliva": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Seed Sower",
+        "item": "Sitrus Berry",
+        "moves": [
+          "Earth Power",
+          "Hyper Voice",
+          "Giga Drain",
+          "Pollen Puff"
+        ],
+        "name": "Arboliva",
+        "nature": "Quiet",
+        "sps": {
+          "at": 0,
+          "df": 2,
+          "hp": 32,
+          "sa": 32,
+          "sd": 0,
+          "sp": 0
+        }
+      },
+      "species": "Arboliva"
+    },
+    "Arcanine": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Intimidate",
+        "item": "Sitrus Berry",
+        "moves": [
+          "Flare Blitz",
+          "Extreme Speed",
+          "Close Combat",
+          "Wild Charge"
+        ],
+        "name": "Arcanine",
+        "nature": "Adamant",
+        "sps": {
+          "at": 32,
+          "df": 0,
+          "hp": 32,
+          "sa": 0,
+          "sd": 0,
+          "sp": 2
+        }
+      },
+      "species": "Arcanine"
+    },
+    "Arcanine-Hisui": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Rock Head",
+        "item": "Focus Sash",
+        "moves": [
+          "Flare Blitz",
+          "Head Smash",
+          "Extreme Speed",
+          "Rock Slide"
+        ],
+        "name": "Arcanine-Hisui",
+        "nature": "Jolly",
+        "sps": {
+          "at": 32,
+          "df": 0,
+          "hp": 1,
+          "sa": 0,
+          "sd": 1,
+          "sp": 32
+        }
+      },
+      "species": "Arcanine-Hisui"
+    },
+    "Archaludon": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Stamina",
+        "item": "Leftovers",
+        "moves": [
+          "Electro Shot",
+          "Dragon Pulse",
+          "Flash Cannon",
+          "Aura Sphere"
+        ],
+        "name": "Archaludon",
+        "nature": "Calm",
+        "sps": {
+          "at": 0,
+          "df": 8,
+          "hp": 32,
+          "sa": 1,
+          "sd": 25,
+          "sp": 0
+        }
+      },
+      "species": "Archaludon"
+    },
+    "Ariados": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Insomnia",
+        "item": "Sitrus Berry",
+        "moves": [
+          "Poison Jab",
+          "Cross Poison",
+          "Knock Off",
+          "First Impression"
+        ],
+        "name": "Ariados",
+        "nature": "Bold",
+        "sps": {
+          "at": 0,
+          "df": 20,
+          "hp": 31,
+          "sa": 0,
+          "sd": 15,
+          "sp": 0
+        }
+      },
+      "species": "Ariados"
+    },
+    "Armarouge": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Flash Fire",
+        "item": "Life Orb",
+        "moves": [
+          "Expanding Force",
+          "Armor Cannon",
+          "Heat Wave",
+          "Aura Sphere"
+        ],
+        "name": "Armarouge",
+        "nature": "Modest",
+        "sps": {
+          "at": 0,
+          "df": 0,
+          "hp": 2,
+          "sa": 32,
+          "sd": 0,
+          "sp": 32
+        }
+      },
+      "species": "Armarouge"
+    },
+    "Aromatisse": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Aroma Veil",
+        "item": "Sitrus Berry",
+        "moves": [
+          "Moonblast",
+          "Dazzling Gleam",
+          "Psychic",
+          "Thunderbolt"
+        ],
+        "name": "Aromatisse",
+        "nature": "Relaxed",
+        "sps": {
+          "at": 0,
+          "df": 28,
+          "hp": 32,
+          "sa": 0,
+          "sd": 6,
+          "sp": 0
+        }
+      },
+      "species": "Aromatisse"
+    },
+    "Audino": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Healer",
+        "item": "Mental Herb",
+        "moves": [
+          "Hyper Voice",
+          "Dazzling Gleam",
+          "Flamethrower",
+          "Grass Knot"
+        ],
+        "name": "Audino",
+        "nature": "Relaxed",
+        "sps": {
+          "at": 0,
+          "df": 32,
+          "hp": 32,
+          "sa": 0,
+          "sd": 2,
+          "sp": 0
+        }
+      },
+      "species": "Audino"
+    },
+    "Aurorus": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Snow Warning",
+        "item": "Never-Melt Ice",
+        "moves": [
+          "Ancient Power",
+          "Blizzard",
+          "Freeze-Dry",
+          "Earth Power"
+        ],
+        "name": "Aurorus",
+        "nature": "Quiet",
+        "sps": {
+          "at": 0,
+          "df": 0,
+          "hp": 32,
+          "sa": 32,
+          "sd": 2,
+          "sp": 0
+        }
+      },
+      "species": "Aurorus"
+    },
+    "Avalugg": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Ice Body",
+        "item": "Leftovers",
+        "moves": [
+          "Body Press",
+          "Avalanche",
+          "Ice Spinner",
+          "Heavy Slam"
+        ],
+        "name": "Avalugg",
+        "nature": "Relaxed",
+        "sps": {
+          "at": 0,
+          "df": 32,
+          "hp": 32,
+          "sa": 0,
+          "sd": 2,
+          "sp": 0
+        }
+      },
+      "species": "Avalugg"
+    },
+    "Avalugg-Hisui": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Sturdy",
+        "item": "Wide Lens",
+        "moves": [
+          "Rock Slide",
+          "Mountain Gale",
+          "Body Press",
+          "Heavy Slam"
+        ],
+        "name": "Avalugg-Hisui",
+        "nature": "Brave",
+        "sps": {
+          "at": 32,
+          "df": 32,
+          "hp": 2,
+          "sa": 0,
+          "sd": 0,
+          "sp": 0
+        }
+      },
+      "species": "Avalugg-Hisui"
+    },
+    "Azumarill": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Huge Power",
+        "item": "Sitrus Berry",
+        "moves": [
+          "Aqua Jet",
+          "Play Rough",
+          "Liquidation",
+          "Ice Spinner"
+        ],
+        "name": "Azumarill",
+        "nature": "Adamant",
+        "sps": {
+          "at": 32,
+          "df": 0,
+          "hp": 31,
+          "sa": 0,
+          "sd": 3,
+          "sp": 0
+        }
+      },
+      "species": "Azumarill"
+    },
+    "Basculegion": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Adaptability",
+        "item": "Life Orb",
+        "moves": [
+          "Last Respects",
+          "Wave Crash",
+          "Aqua Jet",
+          "Flip Turn"
+        ],
+        "name": "Basculegion",
+        "nature": "Jolly",
+        "sps": {
+          "at": 32,
+          "df": 0,
+          "hp": 2,
+          "sa": 0,
+          "sd": 0,
+          "sp": 32
+        }
+      },
+      "species": "Basculegion"
+    },
+    "Basculegion-F": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Swift Swim",
+        "item": "Focus Sash",
+        "moves": [
+          "Shadow Ball",
+          "Muddy Water",
+          "Ice Beam",
+          "Hydro Pump"
+        ],
+        "name": "Basculegion-F",
+        "nature": "Modest",
+        "sps": {
+          "at": 0,
+          "df": 0,
+          "hp": 2,
+          "sa": 32,
+          "sd": 0,
+          "sp": 32
+        }
+      },
+      "species": "Basculegion-F"
+    },
+    "Bastiodon": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Soundproof",
+        "item": "Leftovers",
+        "moves": [
+          "Body Press",
+          "Foul Play",
+          "Metal Burst",
+          "Rock Slide"
+        ],
+        "name": "Bastiodon",
+        "nature": "Sassy",
+        "sps": {
+          "at": 0,
+          "df": 2,
+          "hp": 32,
+          "sa": 0,
+          "sd": 32,
+          "sp": 0
+        }
+      },
+      "species": "Bastiodon"
+    },
+    "Baxcalibur": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Thermal Exchange",
+        "item": "Life Orb",
+        "moves": [
+          "Glaive Rush",
+          "Ice Shard",
+          "Icicle Crash",
+          "High Horsepower"
+        ],
+        "name": "Baxcalibur",
+        "nature": "Adamant",
+        "sps": {
+          "at": 32,
+          "df": 0,
+          "hp": 2,
+          "sa": 0,
+          "sd": 0,
+          "sp": 32
+        }
+      },
+      "species": "Baxcalibur"
+    },
+    "Beartic": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Slush Rush",
+        "item": "Life Orb",
+        "moves": [
+          "Icicle Crash",
+          "Close Combat",
+          "Rock Slide",
+          "Liquidation"
+        ],
+        "name": "Beartic",
+        "nature": "Jolly",
+        "sps": {
+          "at": 32,
+          "df": 0,
+          "hp": 2,
+          "sa": 0,
+          "sd": 0,
+          "sp": 32
+        }
+      },
+      "species": "Beartic"
+    },
+    "Bellibolt": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Electromorphosis",
+        "item": "Leftovers",
+        "moves": [
+          "Parabolic Charge",
+          "Thunderbolt",
+          "Volt Switch",
+          "Muddy Water"
+        ],
+        "name": "Bellibolt",
+        "nature": "Calm",
+        "sps": {
+          "at": 0,
+          "df": 9,
+          "hp": 32,
+          "sa": 0,
+          "sd": 25,
+          "sp": 0
+        }
+      },
+      "species": "Bellibolt"
+    },
+    "Blastoise": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Rain Dish",
+        "item": "White Herb",
+        "moves": [
+          "Water Spout",
+          "Ice Beam",
+          "Dark Pulse",
+          "Aura Sphere"
+        ],
+        "name": "Blastoise",
+        "nature": "Modest",
+        "sps": {
+          "at": 0,
+          "df": 0,
+          "hp": 2,
+          "sa": 32,
+          "sd": 0,
+          "sp": 32
+        }
+      },
+      "species": "Blastoise"
+    },
+    "Blaziken": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Speed Boost",
+        "item": "Focus Sash",
+        "moves": [
+          "Aura Sphere",
+          "Heat Wave",
+          "Overheat",
+          "Scorching Sands"
+        ],
+        "name": "Blaziken",
+        "nature": "Modest",
+        "sps": {
+          "at": 0,
+          "df": 0,
+          "hp": 2,
+          "sa": 32,
+          "sd": 0,
+          "sp": 32
+        }
+      },
+      "species": "Blaziken"
+    },
+    "Ceruledge": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Flash Fire",
+        "item": "Grassy Seed",
+        "moves": [
+          "Bitter Blade",
+          "Shadow Sneak",
+          "Poltergeist",
+          "Close Combat"
+        ],
+        "name": "Ceruledge",
+        "nature": "Jolly",
+        "sps": {
+          "at": 32,
+          "df": 0,
+          "hp": 1,
+          "sa": 0,
+          "sd": 1,
+          "sp": 32
+        }
+      },
+      "species": "Ceruledge"
+    },
+    "Chandelure": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Flash Fire",
+        "item": "Focus Sash",
+        "moves": [
+          "Heat Wave",
+          "Shadow Ball",
+          "Energy Ball",
+          "Psychic"
+        ],
+        "name": "Chandelure",
+        "nature": "Modest",
+        "sps": {
+          "at": 0,
+          "df": 0,
+          "hp": 2,
+          "sa": 32,
+          "sd": 0,
+          "sp": 32
+        }
+      },
+      "species": "Chandelure"
+    },
+    "Charizard": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Solar Power",
+        "item": "Choice Scarf",
+        "moves": [
+          "Heat Wave",
+          "Solar Beam",
+          "Dragon Pulse",
+          "Ancient Power"
+        ],
+        "name": "Charizard",
+        "nature": "Modest",
+        "sps": {
+          "at": 0,
+          "df": 0,
+          "hp": 2,
+          "sa": 32,
+          "sd": 0,
+          "sp": 32
+        }
+      },
+      "species": "Charizard"
+    },
+    "Chesnaught": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Bulletproof",
+        "item": "Leftovers",
+        "moves": [
+          "Body Press",
+          "Wood Hammer",
+          "Drain Punch",
+          "Knock Off"
+        ],
+        "name": "Chesnaught",
+        "nature": "Adamant",
+        "sps": {
+          "at": 32,
+          "df": 0,
+          "hp": 2,
+          "sa": 0,
+          "sd": 0,
+          "sp": 32
+        }
+      },
+      "species": "Chesnaught"
+    },
+    "Cinderace": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Libero",
+        "item": "Focus Sash",
+        "moves": [
+          "Pyro Ball",
+          "Sucker Punch",
+          "High Jump Kick",
+          "Iron Head"
+        ],
+        "name": "Cinderace",
+        "nature": "Jolly",
+        "sps": {
+          "at": 32,
+          "df": 0,
+          "hp": 2,
+          "sa": 0,
+          "sd": 0,
+          "sp": 32
+        }
+      },
+      "species": "Cinderace"
+    },
+    "Clawitzer": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Mega Launcher",
+        "item": "Life Orb",
+        "moves": [
+          "Aura Sphere",
+          "Water Pulse",
+          "Dark Pulse",
+          "Dragon Pulse"
+        ],
+        "name": "Clawitzer",
+        "nature": "Quiet",
+        "sps": {
+          "at": 0,
+          "df": 0,
+          "hp": 32,
+          "sa": 32,
+          "sd": 2,
+          "sp": 0
+        }
+      },
+      "species": "Clawitzer"
+    },
+    "Clefable": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Unaware",
+        "item": "Sitrus Berry",
+        "moves": [
+          "Moonblast",
+          "Icy Wind",
+          "Dazzling Gleam",
+          "Flamethrower"
+        ],
+        "name": "Clefable",
+        "nature": "Bold",
+        "sps": {
+          "at": 0,
+          "df": 32,
+          "hp": 32,
+          "sa": 0,
+          "sd": 2,
+          "sp": 0
+        }
+      },
+      "species": "Clefable"
+    },
+    "Cofagrigus": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Mummy",
+        "item": "Leftovers",
+        "moves": [
+          "Body Press",
+          "Shadow Ball",
+          "Energy Ball",
+          "Psychic"
+        ],
+        "name": "Cofagrigus",
+        "nature": "Relaxed",
+        "sps": {
+          "at": 0,
+          "df": 2,
+          "hp": 32,
+          "sa": 0,
+          "sd": 32,
+          "sp": 0
+        }
+      },
+      "species": "Cofagrigus"
+    },
+    "Conkeldurr": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Iron Fist",
+        "item": "Life Orb",
+        "moves": [
+          "Drain Punch",
+          "Ice Punch",
+          "Thunder Punch",
+          "Rock Slide"
+        ],
+        "name": "Conkeldurr",
+        "nature": "Brave",
+        "sps": {
+          "at": 32,
+          "df": 0,
+          "hp": 32,
+          "sa": 0,
+          "sd": 2,
+          "sp": 0
+        }
+      },
+      "species": "Conkeldurr"
+    },
+    "Corviknight": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Mirror Armor",
+        "item": "Leftovers",
+        "moves": [
+          "Brave Bird",
+          "Power Trip",
+          "Body Press",
+          "Iron Head"
+        ],
+        "name": "Corviknight",
+        "nature": "Careful",
+        "sps": {
+          "at": 1,
+          "df": 1,
+          "hp": 32,
+          "sa": 0,
+          "sd": 15,
+          "sp": 17
+        }
+      },
+      "species": "Corviknight"
+    },
+    "Decidueye": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Long Reach",
+        "item": "Focus Sash",
+        "moves": [
+          "Spirit Shackle",
+          "Leaf Blade",
+          "Brave Bird",
+          "Shadow Sneak"
+        ],
+        "name": "Decidueye",
+        "nature": "Adamant",
+        "sps": {
+          "at": 32,
+          "df": 0,
+          "hp": 2,
+          "sa": 0,
+          "sd": 0,
+          "sp": 32
+        }
+      },
+      "species": "Decidueye"
+    },
+    "Decidueye-Hisui": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Scrappy",
+        "item": "Life Orb",
+        "moves": [
+          "Leaf Blade",
+          "Triple Arrows",
+          "Sucker Punch",
+          "Brave Bird"
+        ],
+        "name": "Decidueye-Hisui",
+        "nature": "Adamant",
+        "sps": {
+          "at": 32,
+          "df": 0,
+          "hp": 2,
+          "sa": 0,
+          "sd": 0,
+          "sp": 32
+        }
+      },
+      "species": "Decidueye-Hisui"
+    },
+    "Dedenne": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Plus",
+        "item": "Choice Scarf",
+        "moves": [
+          "Dazzling Gleam",
+          "Grass Knot",
+          "Volt Switch",
+          "Thunderbolt"
+        ],
+        "name": "Dedenne",
+        "nature": "Timid",
+        "sps": {
+          "at": 0,
+          "df": 0,
+          "hp": 2,
+          "sa": 32,
+          "sd": 0,
+          "sp": 32
+        }
+      },
+      "species": "Dedenne"
+    },
+    "Delphox": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Blaze",
+        "item": "Life Orb",
+        "moves": [
+          "Expanding Force",
+          "Heat Wave",
+          "Focus Blast",
+          "Dazzling Gleam"
+        ],
+        "name": "Delphox",
+        "nature": "Timid",
+        "sps": {
+          "at": 0,
+          "df": 0,
+          "hp": 2,
+          "sa": 32,
+          "sd": 0,
+          "sp": 32
+        }
+      },
+      "species": "Delphox"
+    },
+    "Diggersby": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Huge Power",
+        "item": "Life Orb",
+        "moves": [
+          "High Horsepower",
+          "Earthquake",
+          "Rock Slide",
+          "Ice Punch"
+        ],
+        "name": "Diggersby",
+        "nature": "Jolly",
+        "sps": {
+          "at": 32,
+          "df": 0,
+          "hp": 2,
+          "sa": 0,
+          "sd": 0,
+          "sp": 32
+        }
+      },
+      "species": "Diggersby"
+    },
+    "Ditto": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Imposter",
+        "item": "Choice Scarf",
+        "moves": [
+          "Transform"
+        ],
+        "name": "Ditto",
+        "nature": "Bold",
+        "sps": {
+          "at": 0,
+          "df": 32,
+          "hp": 32,
+          "sa": 0,
+          "sd": 2,
+          "sp": 0
+        }
+      },
+      "species": "Ditto"
+    },
+    "Dragalge": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Adaptability",
+        "item": "Life Orb",
+        "moves": [
+          "Sludge Bomb",
+          "Draco Meteor",
+          "Thunderbolt",
+          "Scald"
+        ],
+        "name": "Dragalge",
+        "nature": "Quiet",
+        "sps": {
+          "at": 0,
+          "df": 2,
+          "hp": 32,
+          "sa": 32,
+          "sd": 0,
+          "sp": 0
+        }
+      },
+      "species": "Dragalge"
+    },
+    "Dragapult": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Clear Body",
+        "item": "Life Orb",
+        "moves": [
+          "Draco Meteor",
+          "Shadow Ball",
+          "Flamethrower",
+          "Thunderbolt"
+        ],
+        "name": "Dragapult",
+        "nature": "Modest",
+        "sps": {
+          "at": 0,
+          "df": 0,
+          "hp": 2,
+          "sa": 32,
+          "sd": 0,
+          "sp": 32
+        }
+      },
+      "species": "Dragapult"
+    },
+    "Dragonite": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Inner Focus",
+        "item": "Life Orb",
+        "moves": [
+          "Extreme Speed",
+          "Dragon Claw",
+          "Rock Slide",
+          "Stomping Tantrum"
+        ],
+        "name": "Dragonite",
+        "nature": "Adamant",
+        "sps": {
+          "at": 32,
+          "df": 0,
+          "hp": 29,
+          "sa": 0,
+          "sd": 0,
+          "sp": 5
+        }
+      },
+      "species": "Dragonite"
+    },
+    "Drampa": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Cloud Nine",
+        "item": "Life Orb",
+        "moves": [
+          "Earth Power",
+          "Flamethrower",
+          "Draco Meteor",
+          "Thunderbolt"
+        ],
+        "name": "Drampa",
+        "nature": "Quiet",
+        "sps": {
+          "at": 0,
+          "df": 0,
+          "hp": 32,
+          "sa": 32,
+          "sd": 2,
+          "sp": 0
+        }
+      },
+      "species": "Drampa"
+    },
+    "Eelektross": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Levitate",
+        "item": "Life Orb",
+        "moves": [
+          "Thunderbolt",
+          "Muddy Water",
+          "Giga Drain",
+          "Flamethrower"
+        ],
+        "name": "Eelektross",
+        "nature": "Modest",
+        "sps": {
+          "at": 0,
+          "df": 0,
+          "hp": 2,
+          "sa": 32,
+          "sd": 0,
+          "sp": 32
+        }
+      },
+      "species": "Eelektross"
+    },
+    "Emolga": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Motor Drive",
+        "item": "Focus Sash",
+        "moves": [
+          "Electroweb",
+          "Air Slash",
+          "Volt Switch",
+          "Discharge"
+        ],
+        "name": "Emolga",
+        "nature": "Timid",
+        "sps": {
+          "at": 0,
+          "df": 0,
+          "hp": 2,
+          "sa": 32,
+          "sd": 0,
+          "sp": 32
+        }
+      },
+      "species": "Emolga"
+    },
+    "Empoleon": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Competitive",
+        "item": "Life Orb",
+        "moves": [
+          "Flash Cannon",
+          "Hydro Pump",
+          "Ice Beam",
+          "Vacuum Wave"
+        ],
+        "name": "Empoleon",
+        "nature": "Modest",
+        "sps": {
+          "at": 0,
+          "df": 0,
+          "hp": 32,
+          "sa": 32,
+          "sd": 2,
+          "sp": 0
+        }
+      },
+      "species": "Empoleon"
+    },
+    "Espathra": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Speed Boost",
+        "item": "Electric Seed",
+        "moves": [
+          "Lumina Crash",
+          "Expanding Force",
+          "Stored Power",
+          "Dazzling Gleam"
+        ],
+        "name": "Espathra",
+        "nature": "Modest",
+        "sps": {
+          "at": 0,
+          "df": 0,
+          "hp": 2,
+          "sa": 32,
+          "sd": 0,
+          "sp": 32
+        }
+      },
+      "species": "Espathra"
+    },
+    "Espeon": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Magic Bounce",
+        "item": "Life Orb",
+        "moves": [
+          "Power Gem",
+          "Dazzling Gleam",
+          "Psychic",
+          "Expanding Force"
+        ],
+        "name": "Espeon",
+        "nature": "Timid",
+        "sps": {
+          "at": 0,
+          "df": 0,
+          "hp": 2,
+          "sa": 32,
+          "sd": 0,
+          "sp": 32
+        }
+      },
+      "species": "Espeon"
+    },
+    "Excadrill": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Sand Rush",
+        "item": "Focus Sash",
+        "moves": [
+          "Earthquake",
+          "High Horsepower",
+          "Iron Head",
+          "Rock Slide"
+        ],
+        "name": "Excadrill",
+        "nature": "Adamant",
+        "sps": {
+          "at": 32,
+          "df": 0,
+          "hp": 2,
+          "sa": 0,
+          "sd": 0,
+          "sp": 32
+        }
+      },
+      "species": "Excadrill"
+    },
+    "Farfetch'd": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Defiant",
+        "item": "Leek",
+        "moves": [
+          "Brave Bird",
+          "Close Combat",
+          "Slash",
+          "Knock Off"
+        ],
+        "name": "Farfetch'd",
+        "nature": "Jolly",
+        "sps": {
+          "at": 32,
+          "df": 0,
+          "hp": 2,
+          "sa": 0,
+          "sd": 0,
+          "sp": 32
+        }
+      },
+      "species": "Farfetch'd"
+    },
+    "Farigiraf": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Armor Tail",
+        "item": "Sitrus Berry",
+        "moves": [
+          "Psychic",
+          "Thunderbolt",
+          "Hyper Voice",
+          "Grass Knot"
+        ],
+        "name": "Farigiraf",
+        "nature": "Calm",
+        "sps": {
+          "at": 0,
+          "df": 15,
+          "hp": 31,
+          "sa": 0,
+          "sd": 20,
+          "sp": 0
+        }
+      },
+      "species": "Farigiraf"
+    },
+    "Feraligatr": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Sheer Force",
+        "item": "Life Orb",
+        "moves": [
+          "Liquidation",
+          "Ice Punch",
+          "Aqua Jet",
+          "Muddy Water"
+        ],
+        "name": "Feraligatr",
+        "nature": "Jolly",
+        "sps": {
+          "at": 32,
+          "df": 0,
+          "hp": 2,
+          "sa": 0,
+          "sd": 0,
+          "sp": 32
+        }
+      },
+      "species": "Feraligatr"
+    },
+    "Flapple": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Hustle",
+        "item": "Choice Scarf",
+        "moves": [
+          "Grav Apple",
+          "Dragon Rush",
+          "U-turn",
+          "Dual Wingbeat"
+        ],
+        "name": "Flapple",
+        "nature": "Jolly",
+        "sps": {
+          "at": 32,
+          "df": 0,
+          "hp": 2,
+          "sa": 0,
+          "sd": 0,
+          "sp": 32
+        }
+      },
+      "species": "Flapple"
+    },
+    "Flareon": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Flash Fire",
+        "item": "Life Orb",
+        "moves": [
+          "Flare Blitz",
+          "Superpower",
+          "Quick Attack",
+          "Facade"
+        ],
+        "name": "Flareon",
+        "nature": "Adamant",
+        "sps": {
+          "at": 32,
+          "df": 2,
+          "hp": 32,
+          "sa": 0,
+          "sd": 0,
+          "sp": 0
+        }
+      },
+      "species": "Flareon"
+    },
+    "Floette-Eternal": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Flower Veil",
+        "item": "Choice Scarf",
+        "moves": [
+          "Light of Ruin",
+          "Dazzling Gleam",
+          "Moonblast",
+          "Psychic"
+        ],
+        "name": "Floette-Eternal",
+        "nature": "Modest",
+        "sps": {
+          "at": 0,
+          "df": 0,
+          "hp": 2,
+          "sa": 32,
+          "sd": 0,
+          "sp": 32
+        }
+      },
+      "species": "Floette-Eternal"
+    },
+    "Florges": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Flower Veil",
+        "item": "Leftovers",
+        "moves": [
+          "Moonblast",
+          "Psychic",
+          "Giga Drain",
+          "Dazzling Gleam"
+        ],
+        "name": "Florges",
+        "nature": "Bold",
+        "sps": {
+          "at": 0,
+          "df": 32,
+          "hp": 32,
+          "sa": 2,
+          "sd": 0,
+          "sp": 0
+        }
+      },
+      "species": "Florges"
+    },
+    "Gallade": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Sharpness",
+        "item": "Focus Sash",
+        "moves": [
+          "Sacred Sword",
+          "Psycho Cut",
+          "Leaf Blade",
+          "Night Slash"
+        ],
+        "name": "Gallade",
+        "nature": "Jolly",
+        "sps": {
+          "at": 32,
+          "df": 0,
+          "hp": 2,
+          "sa": 0,
+          "sd": 0,
+          "sp": 32
+        }
+      },
+      "species": "Gallade"
+    },
+    "Garchomp": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Rough Skin",
+        "item": "Life Orb",
+        "moves": [
+          "Dragon Claw",
+          "Rock Slide",
+          "Earthquake",
+          "Stomping Tantrum"
+        ],
+        "name": "Garchomp",
+        "nature": "Jolly",
+        "sps": {
+          "at": 32,
+          "df": 0,
+          "hp": 2,
+          "sa": 0,
+          "sd": 0,
+          "sp": 32
+        }
+      },
+      "species": "Garchomp"
+    },
+    "Gardevoir": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Telepathy",
+        "item": "Life Orb",
+        "moves": [
+          "Moonblast",
+          "Expanding Force",
+          "Mystical Fire",
+          "Thunderbolt"
+        ],
+        "name": "Gardevoir",
+        "nature": "Timid",
+        "sps": {
+          "at": 0,
+          "df": 0,
+          "hp": 2,
+          "sa": 32,
+          "sd": 0,
+          "sp": 32
+        }
+      },
+      "species": "Gardevoir"
+    },
+    "Garganacl": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Purifying Salt",
+        "item": "Leftovers",
+        "moves": [
+          "Salt Cure",
+          "Body Press",
+          "Rock Slide",
+          "Explosion"
+        ],
+        "name": "Garganacl",
+        "nature": "Impish",
+        "sps": {
+          "at": 0,
+          "df": 2,
+          "hp": 32,
+          "sa": 0,
+          "sd": 32,
+          "sp": 0
+        }
+      },
+      "species": "Garganacl"
+    },
+    "Gengar": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Cursed Body",
+        "item": "Focus Sash",
+        "moves": [
+          "Shadow Ball",
+          "Sludge Bomb",
+          "Dark Pulse",
+          "Focus Blast"
+        ],
+        "name": "Gengar",
+        "nature": "Timid",
+        "sps": {
+          "at": 0,
+          "df": 0,
+          "hp": 2,
+          "sa": 32,
+          "sd": 0,
+          "sp": 32
+        }
+      },
+      "species": "Gengar"
+    },
+    "Gholdengo": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Good as Gold",
+        "item": "Life Orb",
+        "moves": [
+          "Shadow Ball",
+          "Make It Rain",
+          "Power Gem",
+          "Thunderbolt"
+        ],
+        "name": "Gholdengo",
+        "nature": "Timid",
+        "sps": {
+          "at": 0,
+          "df": 0,
+          "hp": 2,
+          "sa": 32,
+          "sd": 0,
+          "sp": 32
+        }
+      },
+      "species": "Gholdengo"
+    },
+    "Glaceon": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Snow Cloak",
+        "item": "Never-Melt Ice",
+        "moves": [
+          "Freeze-Dry",
+          "Blizzard",
+          "Shadow Ball",
+          "Ice Beam"
+        ],
+        "name": "Glaceon",
+        "nature": "Modest",
+        "sps": {
+          "at": 0,
+          "df": 8,
+          "hp": 32,
+          "sa": 5,
+          "sd": 21,
+          "sp": 0
+        }
+      },
+      "species": "Glaceon"
+    },
+    "Glimmora": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Toxic Debris",
+        "item": "Focus Sash",
+        "moves": [
+          "Power Gem",
+          "Earth Power",
+          "Sludge Bomb",
+          "Energy Ball"
+        ],
+        "name": "Glimmora",
+        "nature": "Modest",
+        "sps": {
+          "at": 0,
+          "df": 0,
+          "hp": 2,
+          "sa": 32,
+          "sd": 0,
+          "sp": 32
+        }
+      },
+      "species": "Glimmora"
+    },
+    "Gliscor": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Hyper Cutter",
+        "item": "Psychic Seed",
+        "moves": [
+          "High Horsepower",
+          "Acrobatics",
+          "Dual Wingbeat",
+          "Rock Slide"
+        ],
+        "name": "Gliscor",
+        "nature": "Adamant",
+        "sps": {
+          "at": 25,
+          "df": 0,
+          "hp": 15,
+          "sa": 0,
+          "sd": 0,
+          "sp": 26
+        }
+      },
+      "species": "Gliscor"
+    },
+    "Gogoat": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Sap Sipper",
+        "item": "Leftovers",
+        "moves": [
+          "Horn Leech",
+          "High Horsepower",
+          "Rock Slide",
+          "Stomping Tantrum"
+        ],
+        "name": "Gogoat",
+        "nature": "Careful",
+        "sps": {
+          "at": 2,
+          "df": 0,
+          "hp": 32,
+          "sa": 0,
+          "sd": 32,
+          "sp": 0
+        }
+      },
+      "species": "Gogoat"
+    },
+    "Golisopod": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Emergency Exit",
+        "item": "Life Orb",
+        "moves": [
+          "First Impression",
+          "Leech Life",
+          "Liquidation",
+          "Aqua Jet"
+        ],
+        "name": "Golisopod",
+        "nature": "Adamant",
+        "sps": {
+          "at": 32,
+          "df": 0,
+          "hp": 32,
+          "sa": 0,
+          "sd": 2,
+          "sp": 0
+        }
+      },
+      "species": "Golisopod"
+    },
+    "Golurk": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Iron Fist",
+        "item": "Life Orb",
+        "moves": [
+          "Headlong Rush",
+          "Poltergeist",
+          "Rock Slide",
+          "Ice Punch"
+        ],
+        "name": "Golurk",
+        "nature": "Adamant",
+        "sps": {
+          "at": 32,
+          "df": 2,
+          "hp": 0,
+          "sa": 0,
+          "sd": 0,
+          "sp": 32
+        }
+      },
+      "species": "Golurk"
+    },
+    "Goodra": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Sap Sipper",
+        "item": "Haban Berry",
+        "moves": [
+          "Dragon Pulse",
+          "Flamethrower",
+          "Thunderbolt",
+          "Sludge Bomb"
+        ],
+        "name": "Goodra",
+        "nature": "Modest",
+        "sps": {
+          "at": 0,
+          "df": 2,
+          "hp": 32,
+          "sa": 32,
+          "sd": 0,
+          "sp": 0
+        }
+      },
+      "species": "Goodra"
+    },
+    "Goodra-Hisui": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Shell Armor",
+        "item": "Leftovers",
+        "moves": [
+          "Body Press",
+          "Flash Cannon",
+          "Flamethrower",
+          "Dragon Pulse"
+        ],
+        "name": "Goodra-Hisui",
+        "nature": "Modest",
+        "sps": {
+          "at": 0,
+          "df": 0,
+          "hp": 32,
+          "sa": 32,
+          "sd": 2,
+          "sp": 0
+        }
+      },
+      "species": "Goodra-Hisui"
+    },
+    "Gourgeist-Average": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Frisk",
+        "item": "Occa Berry",
+        "moves": [
+          "Poltergeist",
+          "Power Whip",
+          "Explosion",
+          "Seed Bomb"
+        ],
+        "name": "Gourgeist-Super",
+        "nature": "Relaxed",
+        "sps": {
+          "at": 0,
+          "df": 2,
+          "hp": 32,
+          "sa": 0,
+          "sd": 32,
+          "sp": 0
+        }
+      },
+      "species": "Gourgeist-Average"
+    },
+    "Gourgeist-Large": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Frisk",
+        "item": "Occa Berry",
+        "moves": [
+          "Poltergeist",
+          "Power Whip",
+          "Explosion",
+          "Seed Bomb"
+        ],
+        "name": "Gourgeist-Super",
+        "nature": "Relaxed",
+        "sps": {
+          "at": 0,
+          "df": 2,
+          "hp": 32,
+          "sa": 0,
+          "sd": 32,
+          "sp": 0
+        }
+      },
+      "species": "Gourgeist-Large"
+    },
+    "Gourgeist-Super": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Frisk",
+        "item": "Occa Berry",
+        "moves": [
+          "Poltergeist",
+          "Power Whip",
+          "Explosion",
+          "Seed Bomb"
+        ],
+        "name": "Gourgeist-Super",
+        "nature": "Relaxed",
+        "sps": {
+          "at": 0,
+          "df": 2,
+          "hp": 32,
+          "sa": 0,
+          "sd": 32,
+          "sp": 0
+        }
+      },
+      "species": "Gourgeist-Super"
+    },
+    "Grapploct": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Technician",
+        "item": "Life Orb",
+        "moves": [
+          "Storm Throw",
+          "Mach Punch",
+          "Payback",
+          "Stomping Tantrum"
+        ],
+        "name": "Grapploct",
+        "nature": "Brave",
+        "sps": {
+          "at": 32,
+          "df": 0,
+          "hp": 32,
+          "sa": 0,
+          "sd": 2,
+          "sp": 0
+        }
+      },
+      "species": "Grapploct"
+    },
+    "Greninja": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Protean",
+        "item": "Focus Sash",
+        "moves": [
+          "Dark Pulse",
+          "Ice Beam",
+          "Hydro Pump",
+          "Water Shuriken"
+        ],
+        "name": "Greninja",
+        "nature": "Timid",
+        "sps": {
+          "at": 0,
+          "df": 0,
+          "hp": 2,
+          "sa": 32,
+          "sd": 0,
+          "sp": 32
+        }
+      },
+      "species": "Greninja"
+    },
+    "Grimmsnarl": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Prankster",
+        "item": "Light Clay",
+        "moves": [
+          "Spirit Break",
+          "Foul Play",
+          "Sucker Punch",
+          "Low Kick"
+        ],
+        "name": "Grimmsnarl",
+        "nature": "Careful",
+        "sps": {
+          "at": 2,
+          "df": 0,
+          "hp": 32,
+          "sa": 0,
+          "sd": 32,
+          "sp": 0
+        }
+      },
+      "species": "Grimmsnarl"
+    },
+    "Gyarados": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Intimidate",
+        "item": "Sitrus Berry",
+        "moves": [
+          "Waterfall",
+          "Power Whip",
+          "Ice Fang",
+          "Crunch"
+        ],
+        "name": "Gyarados",
+        "nature": "Adamant",
+        "sps": {
+          "at": 32,
+          "df": 0,
+          "hp": 1,
+          "sa": 0,
+          "sd": 1,
+          "sp": 32
+        }
+      },
+      "species": "Gyarados"
+    },
+    "Hatterene": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Magic Bounce",
+        "item": "Life Orb",
+        "moves": [
+          "Dazzling Gleam",
+          "Expanding Force",
+          "Mystical Fire",
+          "Giga Drain"
+        ],
+        "name": "Hatterene",
+        "nature": "Quiet",
+        "sps": {
+          "at": 0,
+          "df": 2,
+          "hp": 32,
+          "sa": 32,
+          "sd": 0,
+          "sp": 0
+        }
+      },
+      "species": "Hatterene"
+    },
+    "Hawlucha": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Unburden",
+        "item": "Electric Seed",
+        "moves": [
+          "Acrobatics",
+          "Close Combat",
+          "Upper Hand",
+          "Rock Slide"
+        ],
+        "name": "Hawlucha",
+        "nature": "Adamant",
+        "sps": {
+          "at": 32,
+          "df": 0,
+          "hp": 2,
+          "sa": 0,
+          "sd": 0,
+          "sp": 32
+        }
+      },
+      "species": "Hawlucha"
+    },
+    "Heliolisk": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Solar Power",
+        "item": "Choice Scarf",
+        "moves": [
+          "Hyper Voice",
+          "Electroweb",
+          "Dark Pulse",
+          "Thunderbolt"
+        ],
+        "name": "Heliolisk",
+        "nature": "Modest",
+        "sps": {
+          "at": 0,
+          "df": 0,
+          "hp": 2,
+          "sa": 32,
+          "sd": 0,
+          "sp": 32
+        }
+      },
+      "species": "Heliolisk"
+    },
+    "Hippowdon": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Sand Stream",
+        "item": "Leftovers",
+        "moves": [
+          "High Horsepower",
+          "Stone Edge",
+          "Rock Tomb",
+          "Rock Slide"
+        ],
+        "name": "Hippowdon",
+        "nature": "Adamant",
+        "sps": {
+          "at": 8,
+          "df": 1,
+          "hp": 25,
+          "sa": 0,
+          "sd": 32,
+          "sp": 0
+        }
+      },
+      "species": "Hippowdon"
+    },
+    "Houndoom": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Flash Fire",
+        "item": "Focus Sash",
+        "moves": [
+          "Dark Pulse",
+          "Heat Wave",
+          "Snarl",
+          "Sludge Bomb"
+        ],
+        "name": "Houndoom",
+        "nature": "Timid",
+        "sps": {
+          "at": 0,
+          "df": 0,
+          "hp": 2,
+          "sa": 32,
+          "sd": 0,
+          "sp": 32
+        }
+      },
+      "species": "Houndoom"
+    },
+    "Houndstone": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Sand Rush",
+        "item": "Spell Tag",
+        "moves": [
+          "Last Respects",
+          "Shadow Sneak",
+          "Poltergeist",
+          "Play Rough"
+        ],
+        "name": "Houndstone",
+        "nature": "Adamant",
+        "sps": {
+          "at": 32,
+          "df": 0,
+          "hp": 2,
+          "sa": 0,
+          "sd": 0,
+          "sp": 32
+        }
+      },
+      "species": "Houndstone"
+    },
+    "Hydrapple": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Regenerator",
+        "item": "Life Orb",
+        "moves": [
+          "Fickle Beam",
+          "Earth Power",
+          "Giga Drain",
+          "Draco Meteor"
+        ],
+        "name": "Hydrapple",
+        "nature": "Quiet",
+        "sps": {
+          "at": 0,
+          "df": 0,
+          "hp": 32,
+          "sa": 32,
+          "sd": 2,
+          "sp": 0
+        }
+      },
+      "species": "Hydrapple"
+    },
+    "Hydreigon": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Levitate",
+        "item": "Choice Scarf",
+        "moves": [
+          "Draco Meteor",
+          "Dark Pulse",
+          "Earth Power",
+          "Flamethrower"
+        ],
+        "name": "Hydreigon",
+        "nature": "Modest",
+        "sps": {
+          "at": 0,
+          "df": 0,
+          "hp": 2,
+          "sa": 32,
+          "sd": 0,
+          "sp": 32
+        }
+      },
+      "species": "Hydreigon"
+    },
+    "Incineroar": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Intimidate",
+        "item": "Sitrus Berry",
+        "moves": [
+          "Flare Blitz",
+          "Darkest Lariat",
+          "Throat Chop",
+          "Close Combat"
+        ],
+        "name": "Incineroar",
+        "nature": "Careful",
+        "sps": {
+          "at": 0,
+          "df": 14,
+          "hp": 32,
+          "sa": 0,
+          "sd": 20,
+          "sp": 0
+        }
+      },
+      "species": "Incineroar"
+    },
+    "Indeedee": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Psychic Surge",
+        "item": "Choice Scarf",
+        "moves": [
+          "Expanding Force",
+          "Mystical Fire",
+          "Hyper Voice",
+          "Dazzling Gleam"
+        ],
+        "name": "Indeedee",
+        "nature": "Modest",
+        "sps": {
+          "at": 0,
+          "df": 0,
+          "hp": 2,
+          "sa": 32,
+          "sd": 0,
+          "sp": 32
+        }
+      },
+      "species": "Indeedee"
+    },
+    "Indeedee-F": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Psychic Surge",
+        "item": "Rocky Helmet",
+        "moves": [
+          "Psychic",
+          "Terrain Pulse",
+          "Mystical Fire",
+          "Dazzling Gleam"
+        ],
+        "name": "Indeedee-F",
+        "nature": "Bold",
+        "sps": {
+          "at": 0,
+          "df": 32,
+          "hp": 32,
+          "sa": 0,
+          "sd": 2,
+          "sp": 0
+        }
+      },
+      "species": "Indeedee-F"
+    },
+    "Infernape": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Blaze",
+        "item": "Focus Sash",
+        "moves": [
+          "Aura Sphere",
+          "Overheat",
+          "Close Combat",
+          "Heat Wave"
+        ],
+        "name": "Infernape",
+        "nature": "Hasty",
+        "sps": {
+          "at": 2,
+          "df": 0,
+          "hp": 0,
+          "sa": 32,
+          "sd": 0,
+          "sp": 32
+        }
+      },
+      "species": "Infernape"
+    },
+    "Inteleon": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Sniper",
+        "item": "Scope Lens",
+        "moves": [
+          "Snipe Shot",
+          "Ice Beam",
+          "Dark Pulse",
+          "Vacuum Wave"
+        ],
+        "name": "Inteleon",
+        "nature": "Timid",
+        "sps": {
+          "at": 0,
+          "df": 0,
+          "hp": 2,
+          "sa": 32,
+          "sd": 0,
+          "sp": 32
+        }
+      },
+      "species": "Inteleon"
+    },
+    "Jolteon": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Volt Absorb",
+        "item": "Focus Sash",
+        "moves": [
+          "Rising Voltage",
+          "Discharge",
+          "Thunderbolt",
+          "Shadow Ball"
+        ],
+        "name": "Jolteon",
+        "nature": "Timid",
+        "sps": {
+          "at": 0,
+          "df": 0,
+          "hp": 2,
+          "sa": 32,
+          "sd": 0,
+          "sp": 32
+        }
+      },
+      "species": "Jolteon"
+    },
+    "Kangaskhan": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Scrappy",
+        "item": "Silk Scarf",
+        "moves": [
+          "Last Resort",
+          "Double-Edge",
+          "Hammer Arm",
+          "Ice Punch"
+        ],
+        "name": "Kangaskhan",
+        "nature": "Jolly",
+        "sps": {
+          "at": 32,
+          "df": 0,
+          "hp": 2,
+          "sa": 0,
+          "sd": 0,
+          "sp": 32
+        }
+      },
+      "species": "Kangaskhan"
+    },
+    "Kingambit": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Defiant",
+        "item": "Life Orb",
+        "moves": [
+          "Kowtow Cleave",
+          "Sucker Punch",
+          "Iron Head",
+          "Low Kick"
+        ],
+        "name": "Kingambit",
+        "nature": "Adamant",
+        "sps": {
+          "at": 32,
+          "df": 0,
+          "hp": 32,
+          "sa": 0,
+          "sd": 2,
+          "sp": 0
+        }
+      },
+      "species": "Kingambit"
+    },
+    "Kleavor": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Sharpness",
+        "item": "Focus Sash",
+        "moves": [
+          "Stone Axe",
+          "X-Scissor",
+          "Close Combat",
+          "Night Slash"
+        ],
+        "name": "Kleavor",
+        "nature": "Jolly",
+        "sps": {
+          "at": 32,
+          "df": 0,
+          "hp": 2,
+          "sa": 0,
+          "sd": 0,
+          "sp": 32
+        }
+      },
+      "species": "Kleavor"
+    },
+    "Klefki": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Prankster",
+        "item": "Light Clay",
+        "moves": [
+          "Dazzling Gleam",
+          "Draining Kiss",
+          "Foul Play",
+          "Psychic"
+        ],
+        "name": "Klefki",
+        "nature": "Bold",
+        "sps": {
+          "at": 0,
+          "df": 32,
+          "hp": 32,
+          "sa": 0,
+          "sd": 2,
+          "sp": 0
+        }
+      },
+      "species": "Klefki"
+    },
+    "Kommo-o": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Soundproof",
+        "item": "Life Orb",
+        "moves": [
+          "Clanging Scales",
+          "Aura Sphere",
+          "Flamethrower",
+          "Flash Cannon"
+        ],
+        "name": "Kommo-o",
+        "nature": "Modest",
+        "sps": {
+          "at": 0,
+          "df": 0,
+          "hp": 2,
+          "sa": 32,
+          "sd": 0,
+          "sp": 32
+        }
+      },
+      "species": "Kommo-o"
+    },
+    "Krookodile": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Intimidate",
+        "item": "Choice Scarf",
+        "moves": [
+          "High Horsepower",
+          "Knock Off",
+          "Rock Slide",
+          "Earthquake"
+        ],
+        "name": "Krookodile",
+        "nature": "Jolly",
+        "sps": {
+          "at": 32,
+          "df": 0,
+          "hp": 2,
+          "sa": 0,
+          "sd": 0,
+          "sp": 32
+        }
+      },
+      "species": "Krookodile"
+    },
+    "Leafeon": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Chlorophyll",
+        "item": "Life Orb",
+        "moves": [
+          "Knock Off",
+          "Solar Blade",
+          "Leaf Blade",
+          "X-Scissor"
+        ],
+        "name": "Leafeon",
+        "nature": "Adamant",
+        "sps": {
+          "at": 32,
+          "df": 0,
+          "hp": 2,
+          "sa": 0,
+          "sd": 0,
+          "sp": 32
+        }
+      },
+      "species": "Leafeon"
+    },
+    "Liepard": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Prankster",
+        "item": "Focus Sash",
+        "moves": [
+          "Snarl",
+          "Foul Play",
+          "Knock Off",
+          "Dark Pulse"
+        ],
+        "name": "Liepard",
+        "nature": "Timid",
+        "sps": {
+          "at": 0,
+          "df": 0,
+          "hp": 2,
+          "sa": 32,
+          "sd": 0,
+          "sp": 32
+        }
+      },
+      "species": "Liepard"
+    },
+    "Lucario": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Inner Focus",
+        "item": "Choice Scarf",
+        "moves": [
+          "Close Combat",
+          "Meteor Mash",
+          "Bullet Punch",
+          "Stone Edge"
+        ],
+        "name": "Lucario",
+        "nature": "Adamant",
+        "sps": {
+          "at": 32,
+          "df": 0,
+          "hp": 2,
+          "sa": 0,
+          "sd": 0,
+          "sp": 32
+        }
+      },
+      "species": "Lucario"
+    },
+    "Luxray": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Intimidate",
+        "item": "Sitrus Berry",
+        "moves": [
+          "Superpower",
+          "Wild Charge",
+          "Psychic Fangs",
+          "Ice Fang"
+        ],
+        "name": "Luxray",
+        "nature": "Relaxed",
+        "sps": {
+          "at": 2,
+          "df": 32,
+          "hp": 32,
+          "sa": 0,
+          "sd": 0,
+          "sp": 0
+        }
+      },
+      "species": "Luxray"
+    },
+    "Lycanroc-Dusk": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Tough Claws",
+        "item": "Focus Sash",
+        "moves": [
+          "Accelerock",
+          "Rock Slide",
+          "Close Combat",
+          "Psychic Fangs"
+        ],
+        "name": "Lycanroc-Dusk",
+        "nature": "Adamant",
+        "sps": {
+          "at": 32,
+          "df": 0,
+          "hp": 2,
+          "sa": 0,
+          "sd": 0,
+          "sp": 32
+        }
+      },
+      "species": "Lycanroc-Dusk"
+    },
+    "Lycanroc-Midday": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Sand Rush",
+        "item": "Focus Sash",
+        "moves": [
+          "Rock Slide",
+          "Close Combat",
+          "Psychic Fangs",
+          "Accelerock"
+        ],
+        "name": "Lycanroc",
+        "nature": "Adamant",
+        "sps": {
+          "at": 32,
+          "df": 0,
+          "hp": 0,
+          "sa": 0,
+          "sd": 2,
+          "sp": 32
+        }
+      },
+      "species": "Lycanroc-Midday"
+    },
+    "Mabosstiff": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Guard Dog",
+        "item": "Choice Scarf",
+        "moves": [
+          "Psychic Fangs",
+          "Crunch",
+          "Ice Fang",
+          "Jaw Lock"
+        ],
+        "name": "Mabosstiff",
+        "nature": "Jolly",
+        "sps": {
+          "at": 32,
+          "df": 0,
+          "hp": 2,
+          "sa": 0,
+          "sd": 0,
+          "sp": 32
+        }
+      },
+      "species": "Mabosstiff"
+    },
+    "Machamp": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "No Guard",
+        "item": "Life Orb",
+        "moves": [
+          "Dynamic Punch",
+          "Stone Edge",
+          "Poison Jab",
+          "Knock Off"
+        ],
+        "name": "Machamp",
+        "nature": "Brave",
+        "sps": {
+          "at": 32,
+          "df": 0,
+          "hp": 32,
+          "sa": 0,
+          "sd": 2,
+          "sp": 0
+        }
+      },
+      "species": "Machamp"
+    },
+    "Malamar": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Contrary",
+        "item": "Choice Scarf",
+        "moves": [
+          "Superpower",
+          "Knock Off",
+          "Psycho Cut",
+          "Throat Chop"
+        ],
+        "name": "Malamar",
+        "nature": "Jolly",
+        "sps": {
+          "at": 32,
+          "df": 0,
+          "hp": 2,
+          "sa": 0,
+          "sd": 0,
+          "sp": 32
+        }
+      },
+      "species": "Malamar"
+    },
+    "Mamoswine": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Oblivious",
+        "item": "Focus Sash",
+        "moves": [
+          "High Horsepower",
+          "Ice Shard",
+          "Icicle Crash",
+          "Earthquake"
+        ],
+        "name": "Mamoswine",
+        "nature": "Adamant",
+        "sps": {
+          "at": 32,
+          "df": 0,
+          "hp": 2,
+          "sa": 0,
+          "sd": 0,
+          "sp": 32
+        }
+      },
+      "species": "Mamoswine"
+    },
+    "Manectric": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Lightning Rod",
+        "item": "Choice Scarf",
+        "moves": [
+          "Volt Switch",
+          "Thunderbolt",
+          "Snarl",
+          "Overheat"
+        ],
+        "name": "Manectric",
+        "nature": "Timid",
+        "sps": {
+          "at": 0,
+          "df": 0,
+          "hp": 2,
+          "sa": 32,
+          "sd": 0,
+          "sp": 32
+        }
+      },
+      "species": "Manectric"
+    },
+    "Maushold": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Friend Guard",
+        "item": "Chople Berry",
+        "moves": [
+          "Population Bomb",
+          "Super Fang",
+          "Feint",
+          "Beat Up"
+        ],
+        "name": "Maushold",
+        "nature": "Jolly",
+        "sps": {
+          "at": 2,
+          "df": 0,
+          "hp": 32,
+          "sa": 0,
+          "sd": 0,
+          "sp": 32
+        }
+      },
+      "species": "Maushold"
+    },
+    "Maushold-Four": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Friend Guard",
+        "item": "Chople Berry",
+        "moves": [
+          "Population Bomb",
+          "Super Fang",
+          "Feint",
+          "Beat Up"
+        ],
+        "name": "Maushold",
+        "nature": "Jolly",
+        "sps": {
+          "at": 2,
+          "df": 0,
+          "hp": 32,
+          "sa": 0,
+          "sd": 0,
+          "sp": 32
+        }
+      },
+      "species": "Maushold-Four"
+    },
+    "Medicham": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Pure Power",
+        "item": "Focus Sash",
+        "moves": [
+          "Close Combat",
+          "Psycho Cut",
+          "Zen Headbutt",
+          "Ice Punch"
+        ],
+        "name": "Medicham",
+        "nature": "Jolly",
+        "sps": {
+          "at": 32,
+          "df": 0,
+          "hp": 2,
+          "sa": 0,
+          "sd": 0,
+          "sp": 32
+        }
+      },
+      "species": "Medicham"
+    },
+    "Mega Abomasnow": {
+      "acceptedMoves": [],
+      "set": {
+        "item": "Abomasite",
+        "moves": [
+          "Blizzard",
+          "Earth Power",
+          "Energy Ball",
+          "Ice Shard"
+        ],
+        "name": "Abomasnow-Mega",
+        "nature": "Quiet",
+        "sps": {
+          "at": 0,
+          "df": 2,
+          "hp": 32,
+          "sa": 32,
+          "sd": 0,
+          "sp": 0
+        }
+      },
+      "species": "Abomasnow"
+    },
+    "Mega Absol Z": {
+      "acceptedMoves": [],
+      "set": {
+        "item": "Absolite Z",
+        "moves": [
+          "Night Slash",
+          "Shadow Claw",
+          "Close Combat",
+          "Psycho Cut"
+        ],
+        "name": "Absol-Mega-Z",
+        "nature": "Jolly",
+        "sps": {
+          "at": 32,
+          "df": 0,
+          "hp": 2,
+          "sa": 0,
+          "sd": 0,
+          "sp": 32
+        }
+      },
+      "species": "Absol"
+    },
+    "Mega Aerodactyl": {
+      "acceptedMoves": [],
+      "set": {
+        "item": "Aerodactylite",
+        "moves": [
+          "Rock Slide",
+          "Dual Wingbeat",
+          "Ice Fang",
+          "Crunch"
+        ],
+        "name": "Aerodactyl-Mega",
+        "nature": "Jolly",
+        "sps": {
+          "at": 32,
+          "df": 0,
+          "hp": 2,
+          "sa": 0,
+          "sd": 0,
+          "sp": 32
+        }
+      },
+      "species": "Aerodactyl"
+    },
+    "Mega Aggron": {
+      "acceptedMoves": [],
+      "set": {
+        "item": "Aggronite",
+        "moves": [
+          "Body Press",
+          "Heavy Slam",
+          "Rock Slide",
+          "Iron Head"
+        ],
+        "name": "Aggron-Mega",
+        "nature": "Careful",
+        "sps": {
+          "at": 2,
+          "df": 0,
+          "hp": 32,
+          "sa": 0,
+          "sd": 32,
+          "sp": 0
+        }
+      },
+      "species": "Aggron"
+    },
+    "Mega Alakazam": {
+      "acceptedMoves": [],
+      "set": {
+        "item": "Alakazite",
+        "moves": [
+          "Expanding Force",
+          "Focus Blast",
+          "Dazzling Gleam",
+          "Shadow Ball"
+        ],
+        "name": "Alakazam-Mega",
+        "nature": "Modest",
+        "sps": {
+          "at": 0,
+          "df": 0,
+          "hp": 2,
+          "sa": 32,
+          "sd": 0,
+          "sp": 32
+        }
+      },
+      "species": "Alakazam"
+    },
+    "Mega Altaria": {
+      "acceptedMoves": [],
+      "set": {
+        "item": "Altarianite",
+        "moves": [
+          "Hyper Voice",
+          "Draco Meteor",
+          "Flamethrower",
+          "Moonblast"
+        ],
+        "name": "Altaria-Mega",
+        "nature": "Modest",
+        "sps": {
+          "at": 0,
+          "df": 0,
+          "hp": 32,
+          "sa": 32,
+          "sd": 0,
+          "sp": 2
+        }
+      },
+      "species": "Altaria"
+    },
+    "Mega Ampharos": {
+      "acceptedMoves": [],
+      "set": {
+        "item": "Ampharosite",
+        "moves": [
+          "Dragon Pulse",
+          "Thunderbolt",
+          "Power Gem",
+          "Rising Voltage"
+        ],
+        "name": "Ampharos-Mega",
+        "nature": "Quiet",
+        "sps": {
+          "at": 0,
+          "df": 0,
+          "hp": 32,
+          "sa": 32,
+          "sd": 2,
+          "sp": 0
+        }
+      },
+      "species": "Ampharos"
+    },
+    "Mega Audino": {
+      "acceptedMoves": [],
+      "set": {
+        "item": "Audinite",
+        "moves": [
+          "Dazzling Gleam",
+          "Draining Kiss",
+          "Psychic",
+          "Hyper Voice"
+        ],
+        "name": "Audino-Mega",
+        "nature": "Relaxed",
+        "sps": {
+          "at": 0,
+          "df": 14,
+          "hp": 32,
+          "sa": 0,
+          "sd": 20,
+          "sp": 0
+        }
+      },
+      "species": "Audino"
+    },
+    "Mega Banette": {
+      "acceptedMoves": [],
+      "set": {
+        "item": "Banettite",
+        "moves": [
+          "Poltergeist",
+          "Shadow Sneak",
+          "Shadow Claw",
+          "Phantom Force"
+        ],
+        "name": "Banette-Mega",
+        "nature": "Adamant",
+        "sps": {
+          "at": 32,
+          "df": 0,
+          "hp": 32,
+          "sa": 0,
+          "sd": 2,
+          "sp": 0
+        }
+      },
+      "species": "Banette"
+    },
+    "Mega Barbaracle": {
+      "acceptedMoves": [],
+      "set": {
+        "item": "Barbaracite",
+        "moves": [
+          "Close Combat",
+          "Rock Slide",
+          "Night Slash",
+          "Poison Jab"
+        ],
+        "name": "Barbaracle-Mega",
+        "nature": "Adamant",
+        "sps": {
+          "at": 32,
+          "df": 0,
+          "hp": 2,
+          "sa": 0,
+          "sd": 0,
+          "sp": 32
+        }
+      },
+      "species": "Barbaracle"
+    },
+    "Mega Baxcalibur": {
+      "acceptedMoves": [],
+      "set": {
+        "item": "Baxcalibrite",
+        "moves": [
+          "Glaive Rush",
+          "Ice Shard",
+          "Icicle Crash",
+          "High Horsepower"
+        ],
+        "name": "Baxcalibur-Mega",
+        "nature": "Adamant",
+        "sps": {
+          "at": 32,
+          "df": 0,
+          "hp": 1,
+          "sa": 0,
+          "sd": 1,
+          "sp": 32
+        }
+      },
+      "species": "Baxcalibur"
+    },
+    "Mega Beedrill": {
+      "acceptedMoves": [],
+      "set": {
+        "item": "Beedrillite",
+        "moves": [
+          "Poison Jab",
+          "U-turn",
+          "Drill Run",
+          "Knock Off"
+        ],
+        "name": "Beedrill-Mega",
+        "nature": "Jolly",
+        "sps": {
+          "at": 32,
+          "df": 0,
+          "hp": 1,
+          "sa": 0,
+          "sd": 1,
+          "sp": 32
+        }
+      },
+      "species": "Beedrill"
+    },
+    "Mega Blastoise": {
+      "acceptedMoves": [],
+      "set": {
+        "item": "Blastoisinite",
+        "moves": [
+          "Water Spout",
+          "Dark Pulse",
+          "Aura Sphere",
+          "Ice Beam"
+        ],
+        "name": "Blastoise-Mega",
+        "nature": "Modest",
+        "sps": {
+          "at": 0,
+          "df": 0,
+          "hp": 2,
+          "sa": 32,
+          "sd": 0,
+          "sp": 32
+        }
+      },
+      "species": "Blastoise"
+    },
+    "Mega Blaziken": {
+      "acceptedMoves": [],
+      "set": {
+        "item": "Blazikenite",
+        "moves": [
+          "Close Combat",
+          "Flare Blitz",
+          "Rock Slide",
+          "Knock Off"
+        ],
+        "name": "Blaziken-Mega",
+        "nature": "Adamant",
+        "sps": {
+          "at": 32,
+          "df": 0,
+          "hp": 2,
+          "sa": 0,
+          "sd": 0,
+          "sp": 32
+        }
+      },
+      "species": "Blaziken"
+    },
+    "Mega Camerupt": {
+      "acceptedMoves": [],
+      "set": {
+        "item": "Cameruptite",
+        "moves": [
+          "Earth Power",
+          "Heat Wave",
+          "Ancient Power",
+          "Eruption"
+        ],
+        "name": "Camerupt-Mega",
+        "nature": "Quiet",
+        "sps": {
+          "at": 0,
+          "df": 2,
+          "hp": 32,
+          "sa": 32,
+          "sd": 0,
+          "sp": 0
+        }
+      },
+      "species": "Camerupt"
+    },
+    "Mega Chandelure": {
+      "acceptedMoves": [],
+      "set": {
+        "item": "Chandelurite",
+        "moves": [
+          "Heat Wave",
+          "Shadow Ball",
+          "Energy Ball",
+          "Psychic"
+        ],
+        "name": "Chandelure-Mega",
+        "nature": "Timid",
+        "sps": {
+          "at": 0,
+          "df": 0,
+          "hp": 2,
+          "sa": 32,
+          "sd": 0,
+          "sp": 32
+        }
+      },
+      "species": "Chandelure"
+    },
+    "Mega Charizard X": {
+      "acceptedMoves": [],
+      "set": {
+        "item": "Charizardite X",
+        "moves": [
+          "Flare Blitz",
+          "Dragon Claw",
+          "Breaking Swipe",
+          "Flame Charge"
+        ],
+        "name": "Charizard-Mega-X",
+        "nature": "Adamant",
+        "sps": {
+          "at": 32,
+          "df": 0,
+          "hp": 2,
+          "sa": 0,
+          "sd": 0,
+          "sp": 32
+        }
+      },
+      "species": "Charizard"
+    },
+    "Mega Charizard Y": {
+      "acceptedMoves": [],
+      "set": {
+        "item": "Charizardite Y",
+        "moves": [
+          "Heat Wave",
+          "Weather Ball",
+          "Solar Beam",
+          "Ancient Power"
+        ],
+        "name": "Charizard-Mega-Y",
+        "nature": "Modest",
+        "sps": {
+          "at": 0,
+          "df": 0,
+          "hp": 2,
+          "sa": 32,
+          "sd": 0,
+          "sp": 32
+        }
+      },
+      "species": "Charizard"
+    },
+    "Mega Chesnaught": {
+      "acceptedMoves": [],
+      "set": {
+        "item": "Chesnaughtite",
+        "moves": [
+          "Drain Punch",
+          "Grassy Glide",
+          "Body Press",
+          "Wood Hammer"
+        ],
+        "name": "Chesnaught-Mega",
+        "nature": "Adamant",
+        "sps": {
+          "at": 32,
+          "df": 0,
+          "hp": 32,
+          "sa": 0,
+          "sd": 2,
+          "sp": 0
+        }
+      },
+      "species": "Chesnaught"
+    },
+    "Mega Chimecho": {
+      "acceptedMoves": [],
+      "set": {
+        "item": "Chimechite",
+        "moves": [
+          "Flash Cannon",
+          "Psychic",
+          "Boomburst",
+          "Dazzling Gleam"
+        ],
+        "name": "Chimecho-Mega",
+        "nature": "Modest",
+        "sps": {
+          "at": 0,
+          "df": 2,
+          "hp": 32,
+          "sa": 32,
+          "sd": 0,
+          "sp": 0
+        }
+      },
+      "species": "Chimecho"
+    },
+    "Mega Clefable": {
+      "acceptedMoves": [],
+      "set": {
+        "item": "Clefablite",
+        "moves": [
+          "Moonblast",
+          "Air Slash",
+          "Flamethrower",
+          "Thunderbolt"
+        ],
+        "name": "Clefable-Mega",
+        "nature": "Bold",
+        "sps": {
+          "at": 0,
+          "df": 32,
+          "hp": 32,
+          "sa": 0,
+          "sd": 2,
+          "sp": 0
+        }
+      },
+      "species": "Clefable"
+    },
+    "Mega Crabominable": {
+      "acceptedMoves": [],
+      "set": {
+        "item": "Crabominite",
+        "moves": [
+          "Ice Hammer",
+          "Drain Punch",
+          "Thunder Punch",
+          "Rock Slide"
+        ],
+        "name": "Crabominable-Mega",
+        "nature": "Brave",
+        "sps": {
+          "at": 32,
+          "df": 0,
+          "hp": 32,
+          "sa": 0,
+          "sd": 2,
+          "sp": 0
+        }
+      },
+      "species": "Crabominable"
+    },
+    "Mega Delphox": {
+      "acceptedMoves": [],
+      "set": {
+        "item": "Delphoxite",
+        "moves": [
+          "Heat Wave",
+          "Psychic",
+          "Psyshock",
+          "Expanding Force"
+        ],
+        "name": "Delphox-Mega",
+        "nature": "Timid",
+        "sps": {
+          "at": 0,
+          "df": 9,
+          "hp": 10,
+          "sa": 15,
+          "sd": 0,
+          "sp": 32
+        }
+      },
+      "species": "Delphox"
+    },
+    "Mega Dragalge": {
+      "acceptedMoves": [],
+      "set": {
+        "item": "Dragalgite",
+        "moves": [
+          "Sludge Bomb",
+          "Draco Meteor",
+          "Thunderbolt",
+          "Dragon Pulse"
+        ],
+        "name": "Dragalge-Mega",
+        "nature": "Quiet",
+        "sps": {
+          "at": 0,
+          "df": 2,
+          "hp": 32,
+          "sa": 32,
+          "sd": 0,
+          "sp": 0
+        }
+      },
+      "species": "Dragalge"
+    },
+    "Mega Dragonite": {
+      "acceptedMoves": [],
+      "set": {
+        "item": "Dragoninite",
+        "moves": [
+          "Dragon Pulse",
+          "Heat Wave",
+          "Thunderbolt",
+          "Hurricane"
+        ],
+        "name": "Dragonite-Mega",
+        "nature": "Modest",
+        "sps": {
+          "at": 0,
+          "df": 0,
+          "hp": 2,
+          "sa": 32,
+          "sd": 0,
+          "sp": 32
+        }
+      },
+      "species": "Dragonite"
+    },
+    "Mega Drampa": {
+      "acceptedMoves": [],
+      "set": {
+        "item": "Drampanite",
+        "moves": [
+          "Hyper Voice",
+          "Dragon Pulse",
+          "Earth Power",
+          "Flamethrower"
+        ],
+        "name": "Drampa-Mega",
+        "nature": "Quiet",
+        "sps": {
+          "at": 0,
+          "df": 0,
+          "hp": 32,
+          "sa": 32,
+          "sd": 2,
+          "sp": 0
+        }
+      },
+      "species": "Drampa"
+    },
+    "Mega Eelektross": {
+      "acceptedMoves": [],
+      "set": {
+        "item": "Eelektrossite",
+        "moves": [
+          "Flamethrower",
+          "Thunderbolt",
+          "Discharge",
+          "Giga Drain"
+        ],
+        "name": "Eelektross-Mega",
+        "nature": "Timid",
+        "sps": {
+          "at": 0,
+          "df": 0,
+          "hp": 1,
+          "sa": 32,
+          "sd": 1,
+          "sp": 32
+        }
+      },
+      "species": "Eelektross"
+    },
+    "Mega Emboar": {
+      "acceptedMoves": [],
+      "set": {
+        "item": "Emboarite",
+        "moves": [
+          "Flare Blitz",
+          "Sucker Punch",
+          "Rock Slide",
+          "Close Combat"
+        ],
+        "name": "Emboar-Mega",
+        "nature": "Adamant",
+        "sps": {
+          "at": 32,
+          "df": 0,
+          "hp": 32,
+          "sa": 0,
+          "sd": 2,
+          "sp": 0
+        }
+      },
+      "species": "Emboar"
+    },
+    "Mega Excadrill": {
+      "acceptedMoves": [],
+      "set": {
+        "item": "Excadrite",
+        "moves": [
+          "Iron Head",
+          "High Horsepower",
+          "Rock Slide",
+          "Earthquake"
+        ],
+        "name": "Excadrill-Mega",
+        "nature": "Adamant",
+        "sps": {
+          "at": 32,
+          "df": 0,
+          "hp": 2,
+          "sa": 0,
+          "sd": 0,
+          "sp": 32
+        }
+      },
+      "species": "Excadrill"
+    },
+    "Mega Falinks": {
+      "acceptedMoves": [],
+      "set": {
+        "item": "Falinksite",
+        "moves": [
+          "Close Combat",
+          "Rock Slide",
+          "Knock Off",
+          "Poison Jab"
+        ],
+        "name": "Falinks-Mega",
+        "nature": "Jolly",
+        "sps": {
+          "at": 32,
+          "df": 0,
+          "hp": 2,
+          "sa": 0,
+          "sd": 0,
+          "sp": 32
+        }
+      },
+      "species": "Falinks"
+    },
+    "Mega Feraligatr": {
+      "acceptedMoves": [],
+      "set": {
+        "item": "Feraligite",
+        "moves": [
+          "Liquidation",
+          "Double-Edge",
+          "Aqua Jet",
+          "Ice Punch"
+        ],
+        "name": "Feraligatr-Mega",
+        "nature": "Jolly",
+        "sps": {
+          "at": 32,
+          "df": 0,
+          "hp": 1,
+          "sa": 0,
+          "sd": 1,
+          "sp": 32
+        }
+      },
+      "species": "Feraligatr"
+    },
+    "Mega Floette": {
+      "acceptedMoves": [],
+      "set": {
+        "item": "Floettite",
+        "moves": [
+          "Dazzling Gleam",
+          "Moonblast",
+          "Light of Ruin",
+          "Psychic"
+        ],
+        "name": "Floette-Mega",
+        "nature": "Timid",
+        "sps": {
+          "at": 0,
+          "df": 0,
+          "hp": 2,
+          "sa": 32,
+          "sd": 0,
+          "sp": 32
+        }
+      },
+      "species": "Floette-Eternal"
+    },
+    "Mega Froslass": {
+      "acceptedMoves": [],
+      "set": {
+        "item": "Froslassite",
+        "moves": [
+          "Blizzard",
+          "Shadow Ball",
+          "Thunderbolt",
+          "Weather Ball"
+        ],
+        "name": "Froslass-Mega",
+        "nature": "Timid",
+        "sps": {
+          "at": 0,
+          "df": 0,
+          "hp": 2,
+          "sa": 32,
+          "sd": 0,
+          "sp": 32
+        }
+      },
+      "species": "Froslass"
+    },
+    "Mega Gallade": {
+      "acceptedMoves": [],
+      "set": {
+        "item": "Galladite",
+        "moves": [
+          "Psycho Cut",
+          "Sacred Sword",
+          "Drain Punch",
+          "Rock Slide"
+        ],
+        "name": "Gallade-Mega",
+        "nature": "Jolly",
+        "sps": {
+          "at": 32,
+          "df": 0,
+          "hp": 2,
+          "sa": 0,
+          "sd": 0,
+          "sp": 32
+        }
+      },
+      "species": "Gallade"
+    },
+    "Mega Garchomp": {
+      "acceptedMoves": [],
+      "set": {
+        "item": "Garchompite",
+        "moves": [
+          "Rock Slide",
+          "Stomping Tantrum",
+          "Dragon Claw",
+          "Earthquake"
+        ],
+        "name": "Garchomp-Mega",
+        "nature": "Adamant",
+        "sps": {
+          "at": 32,
+          "df": 0,
+          "hp": 2,
+          "sa": 0,
+          "sd": 0,
+          "sp": 32
+        }
+      },
+      "species": "Garchomp"
+    },
+    "Mega Garchomp Z": {
+      "acceptedMoves": [],
+      "set": {
+        "item": "Garchompite Z",
+        "moves": [
+          "Power Gem",
+          "Earth Power",
+          "Dragon Pulse",
+          "Flamethrower"
+        ],
+        "name": "Garchomp-Mega-Z",
+        "nature": "Modest",
+        "sps": {
+          "at": 0,
+          "df": 0,
+          "hp": 2,
+          "sa": 32,
+          "sd": 0,
+          "sp": 32
+        }
+      },
+      "species": "Garchomp"
+    },
+    "Mega Gardevoir": {
+      "acceptedMoves": [],
+      "set": {
+        "item": "Gardevoirite",
+        "moves": [
+          "Hyper Voice",
+          "Expanding Force",
+          "Thunderbolt",
+          "Mystical Fire"
+        ],
+        "name": "Gardevoir-Mega",
+        "nature": "Modest",
+        "sps": {
+          "at": 0,
+          "df": 0,
+          "hp": 2,
+          "sa": 32,
+          "sd": 0,
+          "sp": 32
+        }
+      },
+      "species": "Gardevoir"
+    },
+    "Mega Gengar": {
+      "acceptedMoves": [],
+      "set": {
+        "item": "Gengarite",
+        "moves": [
+          "Shadow Ball",
+          "Sludge Bomb",
+          "Focus Blast",
+          "Psychic"
+        ],
+        "name": "Gengar-Mega",
+        "nature": "Modest",
+        "sps": {
+          "at": 0,
+          "df": 0,
+          "hp": 2,
+          "sa": 32,
+          "sd": 0,
+          "sp": 32
+        }
+      },
+      "species": "Gengar"
+    },
+    "Mega Glalie": {
+      "acceptedMoves": [],
+      "set": {
+        "item": "Glalitite",
+        "moves": [
+          "Explosion",
+          "Body Slam",
+          "Ice Shard",
+          "Crunch"
+        ],
+        "name": "Glalie-Mega",
+        "nature": "Jolly",
+        "sps": {
+          "at": 32,
+          "df": 0,
+          "hp": 2,
+          "sa": 0,
+          "sd": 0,
+          "sp": 32
+        }
+      },
+      "species": "Glalie"
+    },
+    "Mega Glimmora": {
+      "acceptedMoves": [],
+      "set": {
+        "item": "Glimmoranite",
+        "moves": [
+          "Power Gem",
+          "Earth Power",
+          "Sludge Bomb",
+          "Energy Ball"
+        ],
+        "name": "Glimmora-Mega",
+        "nature": "Timid",
+        "sps": {
+          "at": 0,
+          "df": 0,
+          "hp": 2,
+          "sa": 32,
+          "sd": 0,
+          "sp": 32
+        }
+      },
+      "species": "Glimmora"
+    },
+    "Mega Golisopod": {
+      "acceptedMoves": [],
+      "set": {
+        "item": "Golisopite",
+        "moves": [
+          "Leech Life",
+          "Iron Head",
+          "Sucker Punch",
+          "Close Combat"
+        ],
+        "name": "Golisopod-Mega",
+        "nature": "Adamant",
+        "sps": {
+          "at": 32,
+          "df": 0,
+          "hp": 32,
+          "sa": 0,
+          "sd": 2,
+          "sp": 0
+        }
+      },
+      "species": "Golisopod"
+    },
+    "Mega Golurk": {
+      "acceptedMoves": [],
+      "set": {
+        "item": "Golurkite",
+        "moves": [
+          "Poltergeist",
+          "Headlong Rush",
+          "Ice Punch",
+          "Rock Slide"
+        ],
+        "name": "Golurk-Mega",
+        "nature": "Brave",
+        "sps": {
+          "at": 32,
+          "df": 0,
+          "hp": 32,
+          "sa": 0,
+          "sd": 2,
+          "sp": 0
+        }
+      },
+      "species": "Golurk"
+    },
+    "Mega Greninja": {
+      "acceptedMoves": [],
+      "set": {
+        "item": "Greninjite",
+        "moves": [
+          "Dark Pulse",
+          "Ice Beam",
+          "Gunk Shot",
+          "Rock Slide"
+        ],
+        "name": "Greninja-Mega",
+        "nature": "Timid",
+        "sps": {
+          "at": 0,
+          "df": 0,
+          "hp": 2,
+          "sa": 32,
+          "sd": 0,
+          "sp": 32
+        }
+      },
+      "species": "Greninja"
+    },
+    "Mega Gyarados": {
+      "acceptedMoves": [],
+      "set": {
+        "item": "Gyaradosite",
+        "moves": [
+          "Waterfall",
+          "Crunch",
+          "Ice Fang",
+          "Lash Out"
+        ],
+        "name": "Gyarados-Mega",
+        "nature": "Adamant",
+        "sps": {
+          "at": 32,
+          "df": 0,
+          "hp": 2,
+          "sa": 0,
+          "sd": 0,
+          "sp": 32
+        }
+      },
+      "species": "Gyarados"
+    },
+    "Mega Hawlucha": {
+      "acceptedMoves": [],
+      "set": {
+        "item": "Hawluchanite",
+        "moves": [
+          "Brave Bird",
+          "Dual Wingbeat",
+          "Close Combat",
+          "Stone Edge"
+        ],
+        "name": "Hawlucha-Mega",
+        "nature": "Jolly",
+        "sps": {
+          "at": 32,
+          "df": 2,
+          "hp": 0,
+          "sa": 0,
+          "sd": 0,
+          "sp": 32
+        }
+      },
+      "species": "Hawlucha"
+    },
+    "Mega Heracross": {
+      "acceptedMoves": [],
+      "set": {
+        "item": "Heracronite",
+        "moves": [
+          "Rock Blast",
+          "Pin Missile",
+          "Close Combat",
+          "Bullet Seed"
+        ],
+        "name": "Heracross-Mega",
+        "nature": "Adamant",
+        "sps": {
+          "at": 32,
+          "df": 0,
+          "hp": 32,
+          "sa": 0,
+          "sd": 2,
+          "sp": 0
+        }
+      },
+      "species": "Heracross"
+    },
+    "Mega Houndoom": {
+      "acceptedMoves": [],
+      "set": {
+        "item": "Houndoominite",
+        "moves": [
+          "Heat Wave",
+          "Dark Pulse",
+          "Solar Beam",
+          "Overheat"
+        ],
+        "name": "Houndoom-Mega",
+        "nature": "Timid",
+        "sps": {
+          "at": 0,
+          "df": 0,
+          "hp": 1,
+          "sa": 32,
+          "sd": 1,
+          "sp": 32
+        }
+      },
+      "species": "Houndoom"
+    },
+    "Mega Kangaskhan": {
+      "acceptedMoves": [],
+      "set": {
+        "item": "Kangaskhanite",
+        "moves": [
+          "Double-Edge",
+          "Sucker Punch",
+          "Ice Punch",
+          "Drain Punch"
+        ],
+        "name": "Kangaskhan-Mega",
+        "nature": "Adamant",
+        "sps": {
+          "at": 32,
+          "df": 12,
+          "hp": 14,
+          "sa": 0,
+          "sd": 8,
+          "sp": 0
+        }
+      },
+      "species": "Kangaskhan"
+    },
+    "Mega Lopunny": {
+      "acceptedMoves": [],
+      "set": {
+        "item": "Lopunnite",
+        "moves": [
+          "Close Combat",
+          "Triple Axel",
+          "Thunder Punch",
+          "U-turn"
+        ],
+        "name": "Lopunny-Mega",
+        "nature": "Jolly",
+        "sps": {
+          "at": 32,
+          "df": 0,
+          "hp": 2,
+          "sa": 0,
+          "sd": 0,
+          "sp": 32
+        }
+      },
+      "species": "Lopunny"
+    },
+    "Mega Lucario": {
+      "acceptedMoves": [],
+      "set": {
+        "item": "Lucarionite",
+        "moves": [
+          "Close Combat",
+          "Meteor Mash",
+          "Bullet Punch",
+          "Rock Slide"
+        ],
+        "name": "Lucario-Mega",
+        "nature": "Jolly",
+        "sps": {
+          "at": 32,
+          "df": 0,
+          "hp": 2,
+          "sa": 0,
+          "sd": 0,
+          "sp": 32
+        }
+      },
+      "species": "Lucario"
+    },
+    "Mega Lucario Z": {
+      "acceptedMoves": [],
+      "set": {
+        "item": "Lucarionite Z",
+        "moves": [
+          "Aura Sphere",
+          "Flash Cannon",
+          "Dark Pulse",
+          "Terrain Pulse"
+        ],
+        "name": "Lucario-Mega-Z",
+        "nature": "Timid",
+        "sps": {
+          "at": 0,
+          "df": 0,
+          "hp": 2,
+          "sa": 32,
+          "sd": 0,
+          "sp": 32
+        }
+      },
+      "species": "Lucario"
+    },
+    "Mega Malamar": {
+      "acceptedMoves": [],
+      "set": {
+        "item": "Malamarite",
+        "moves": [
+          "Superpower",
+          "Knock Off",
+          "Psycho Cut",
+          "Throat Chop"
+        ],
+        "name": "Malamar-Mega",
+        "nature": "Relaxed",
+        "sps": {
+          "at": 0,
+          "df": 32,
+          "hp": 32,
+          "sa": 0,
+          "sd": 2,
+          "sp": 0
+        }
+      },
+      "species": "Malamar"
+    },
+    "Mega Manectric": {
+      "acceptedMoves": [],
+      "set": {
+        "item": "Manectite",
+        "moves": [
+          "Snarl",
+          "Volt Switch",
+          "Thunderbolt",
+          "Overheat"
+        ],
+        "name": "Manectric-Mega",
+        "nature": "Timid",
+        "sps": {
+          "at": 0,
+          "df": 0,
+          "hp": 2,
+          "sa": 32,
+          "sd": 0,
+          "sp": 32
+        }
+      },
+      "species": "Manectric"
+    },
+    "Mega Mawile": {
+      "acceptedMoves": [],
+      "set": {
+        "item": "Mawilite",
+        "moves": [
+          "Play Rough",
+          "Sucker Punch",
+          "Iron Head",
+          "Rock Slide"
+        ],
+        "name": "Mawile-Mega",
+        "nature": "Brave",
+        "sps": {
+          "at": 32,
+          "df": 0,
+          "hp": 32,
+          "sa": 0,
+          "sd": 2,
+          "sp": 0
+        }
+      },
+      "species": "Mawile"
+    },
+    "Mega Medicham": {
+      "acceptedMoves": [],
+      "set": {
+        "item": "Medichamite",
+        "moves": [
+          "Close Combat",
+          "Psycho Cut",
+          "Rock Slide",
+          "Zen Headbutt"
+        ],
+        "name": "Medicham-Mega",
+        "nature": "Jolly",
+        "sps": {
+          "at": 32,
+          "df": 0,
+          "hp": 2,
+          "sa": 0,
+          "sd": 0,
+          "sp": 32
+        }
+      },
+      "species": "Medicham"
+    },
+    "Mega Meganium": {
+      "acceptedMoves": [],
+      "set": {
+        "item": "Meganiumite",
+        "moves": [
+          "Solar Beam",
+          "Weather Ball",
+          "Dazzling Gleam",
+          "Earth Power"
+        ],
+        "name": "Meganium-Mega",
+        "nature": "Timid",
+        "sps": {
+          "at": 0,
+          "df": 0,
+          "hp": 2,
+          "sa": 32,
+          "sd": 0,
+          "sp": 32
+        }
+      },
+      "species": "Meganium"
+    },
+    "Mega Meowstic": {
+      "acceptedMoves": [],
+      "set": {
+        "item": "Meowsticite",
+        "moves": [
+          "Expanding Force",
+          "Thunderbolt",
+          "Dark Pulse",
+          "Alluring Voice"
+        ],
+        "name": "Meowstic-F-Mega",
+        "nature": "Timid",
+        "sps": {
+          "at": 0,
+          "df": 0,
+          "hp": 2,
+          "sa": 32,
+          "sd": 0,
+          "sp": 32
+        }
+      },
+      "species": "Meowstic-F"
+    },
+    "Mega Metagross": {
+      "acceptedMoves": [],
+      "set": {
+        "item": "Metagrossite",
+        "moves": [
+          "Psychic Fangs",
+          "Iron Head",
+          "Stomping Tantrum",
+          "Ice Punch"
+        ],
+        "name": "Metagross-Mega",
+        "nature": "Jolly",
+        "sps": {
+          "at": 32,
+          "df": 0,
+          "hp": 2,
+          "sa": 0,
+          "sd": 0,
+          "sp": 32
+        }
+      },
+      "species": "Metagross"
+    },
+    "Mega Pidgeot": {
+      "acceptedMoves": [],
+      "set": {
+        "item": "Pidgeotite",
+        "moves": [
+          "Hurricane",
+          "Heat Wave",
+          "Hyper Beam",
+          "U-turn"
+        ],
+        "name": "Pidgeot-Mega",
+        "nature": "Timid",
+        "sps": {
+          "at": 0,
+          "df": 0,
+          "hp": 2,
+          "sa": 32,
+          "sd": 0,
+          "sp": 32
+        }
+      },
+      "species": "Pidgeot"
+    },
+    "Mega Pinsir": {
+      "acceptedMoves": [],
+      "set": {
+        "item": "Pinsirite",
+        "moves": [
+          "Body Slam",
+          "Feint",
+          "Storm Throw",
+          "Close Combat"
+        ],
+        "name": "Pinsir-Mega",
+        "nature": "Jolly",
+        "sps": {
+          "at": 32,
+          "df": 0,
+          "hp": 2,
+          "sa": 0,
+          "sd": 0,
+          "sp": 32
+        }
+      },
+      "species": "Pinsir"
+    },
+    "Mega Pyroar": {
+      "acceptedMoves": [],
+      "set": {
+        "item": "Pyroarite",
+        "moves": [
+          "Heat Wave",
+          "Overheat",
+          "Scorching Sands",
+          "Solar Beam"
+        ],
+        "name": "Pyroar-Mega",
+        "nature": "Timid",
+        "sps": {
+          "at": 0,
+          "df": 0,
+          "hp": 2,
+          "sa": 32,
+          "sd": 0,
+          "sp": 32
+        }
+      },
+      "species": "Pyroar"
+    },
+    "Mega Raichu X": {
+      "acceptedMoves": [],
+      "set": {
+        "item": "Raichunite X",
+        "moves": [
+          "Volt Tackle",
+          "Volt Switch",
+          "Rising Voltage",
+          "Play Rough"
+        ],
+        "name": "Raichu-Mega-X",
+        "nature": "Jolly",
+        "sps": {
+          "at": 32,
+          "df": 0,
+          "hp": 2,
+          "sa": 0,
+          "sd": 0,
+          "sp": 32
+        }
+      },
+      "species": "Raichu"
+    },
+    "Mega Raichu Y": {
+      "acceptedMoves": [],
+      "set": {
+        "item": "Raichunite Y",
+        "moves": [
+          "Zap Cannon",
+          "Focus Blast",
+          "Volt Switch",
+          "Grass Knot"
+        ],
+        "name": "Raichu-Mega-Y",
+        "nature": "Timid",
+        "sps": {
+          "at": 0,
+          "df": 11,
+          "hp": 32,
+          "sa": 0,
+          "sd": 0,
+          "sp": 23
+        }
+      },
+      "species": "Raichu"
+    },
+    "Mega Sableye": {
+      "acceptedMoves": [],
+      "set": {
+        "item": "Sablenite",
+        "moves": [
+          "Foul Play",
+          "Snarl",
+          "Dark Pulse",
+          "Knock Off"
+        ],
+        "name": "Sableye-Mega",
+        "nature": "Sassy",
+        "sps": {
+          "at": 0,
+          "df": 9,
+          "hp": 32,
+          "sa": 0,
+          "sd": 25,
+          "sp": 0
+        }
+      },
+      "species": "Sableye"
+    },
+    "Mega Salamence": {
+      "acceptedMoves": [],
+      "set": {
+        "item": "Salamencite",
+        "moves": [
+          "Hyper Voice",
+          "Draco Meteor",
+          "Flamethrower",
+          "Dragon Pulse"
+        ],
+        "name": "Salamence-Mega",
+        "nature": "Modest",
+        "sps": {
+          "at": 0,
+          "df": 0,
+          "hp": 2,
+          "sa": 32,
+          "sd": 0,
+          "sp": 32
+        }
+      },
+      "species": "Salamence"
+    },
+    "Mega Sceptile": {
+      "acceptedMoves": [],
+      "set": {
+        "item": "Sceptilite",
+        "moves": [
+          "Dragon Pulse",
+          "Earth Power",
+          "Energy Ball",
+          "Leaf Storm"
+        ],
+        "name": "Sceptile-Mega",
+        "nature": "Timid",
+        "sps": {
+          "at": 0,
+          "df": 0,
+          "hp": 2,
+          "sa": 32,
+          "sd": 0,
+          "sp": 32
+        }
+      },
+      "species": "Sceptile"
+    },
+    "Mega Scizor": {
+      "acceptedMoves": [],
+      "set": {
+        "item": "Scizorite",
+        "moves": [
+          "Bullet Punch",
+          "Bug Bite",
+          "Close Combat",
+          "Dual Wingbeat"
+        ],
+        "name": "Scizor-Mega",
+        "nature": "Adamant",
+        "sps": {
+          "at": 32,
+          "df": 0,
+          "hp": 32,
+          "sa": 0,
+          "sd": 2,
+          "sp": 0
+        }
+      },
+      "species": "Scizor"
+    },
+    "Mega Scolipede": {
+      "acceptedMoves": [],
+      "set": {
+        "item": "Scolipite",
+        "moves": [
+          "Leech Life",
+          "Poison Jab",
+          "Gunk Shot",
+          "Rock Slide"
+        ],
+        "name": "Scolipede-Mega",
+        "nature": "Adamant",
+        "sps": {
+          "at": 32,
+          "df": 0,
+          "hp": 2,
+          "sa": 0,
+          "sd": 0,
+          "sp": 32
+        }
+      },
+      "species": "Scolipede"
+    },
+    "Mega Scovillain": {
+      "acceptedMoves": [],
+      "set": {
+        "item": "Scovillainite",
+        "moves": [
+          "Overheat",
+          "Giga Drain",
+          "Flamethrower",
+          "Leaf Storm"
+        ],
+        "name": "Scovillain-Mega",
+        "nature": "Calm",
+        "sps": {
+          "at": 0,
+          "df": 19,
+          "hp": 32,
+          "sa": 0,
+          "sd": 15,
+          "sp": 0
+        }
+      },
+      "species": "Scovillain"
+    },
+    "Mega Scrafty": {
+      "acceptedMoves": [],
+      "set": {
+        "item": "Scraftinite",
+        "moves": [
+          "Knock Off",
+          "Close Combat",
+          "Rock Slide",
+          "Ice Punch"
+        ],
+        "name": "Scrafty-Mega",
+        "nature": "Brave",
+        "sps": {
+          "at": 32,
+          "df": 0,
+          "hp": 32,
+          "sa": 0,
+          "sd": 2,
+          "sp": 0
+        }
+      },
+      "species": "Scrafty"
+    },
+    "Mega Sharpedo": {
+      "acceptedMoves": [],
+      "set": {
+        "item": "Sharpedonite",
+        "moves": [
+          "Crunch",
+          "Psychic Fangs",
+          "Liquidation",
+          "Ice Fang"
+        ],
+        "name": "Sharpedo-Mega",
+        "nature": "Adamant",
+        "sps": {
+          "at": 32,
+          "df": 0,
+          "hp": 2,
+          "sa": 0,
+          "sd": 0,
+          "sp": 32
+        }
+      },
+      "species": "Sharpedo"
+    },
+    "Mega Skarmory": {
+      "acceptedMoves": [],
+      "set": {
+        "item": "Skarmorite",
+        "moves": [
+          "Iron Head",
+          "Brave Bird",
+          "Drill Run",
+          "Rock Slide"
+        ],
+        "name": "Skarmory-Mega",
+        "nature": "Jolly",
+        "sps": {
+          "at": 32,
+          "df": 0,
+          "hp": 2,
+          "sa": 0,
+          "sd": 0,
+          "sp": 32
+        }
+      },
+      "species": "Skarmory"
+    },
+    "Mega Slowbro": {
+      "acceptedMoves": [],
+      "set": {
+        "item": "Slowbronite",
+        "moves": [
+          "Expanding Force",
+          "Scald",
+          "Body Press",
+          "Stored Power"
+        ],
+        "name": "Slowbro-Mega",
+        "nature": "Quiet",
+        "sps": {
+          "at": 0,
+          "df": 0,
+          "hp": 32,
+          "sa": 32,
+          "sd": 2,
+          "sp": 0
+        }
+      },
+      "species": "Slowbro"
+    },
+    "Mega Staraptor": {
+      "acceptedMoves": [],
+      "set": {
+        "item": "Staraptite",
+        "moves": [
+          "Close Combat",
+          "Brave Bird",
+          "Dual Wingbeat",
+          "Blaze Kick"
+        ],
+        "name": "Staraptor-Mega",
+        "nature": "Jolly",
+        "sps": {
+          "at": 1,
+          "df": 0,
+          "hp": 29,
+          "sa": 0,
+          "sd": 4,
+          "sp": 32
+        }
+      },
+      "species": "Staraptor"
+    },
+    "Mega Starmie": {
+      "acceptedMoves": [],
+      "set": {
+        "item": "Starminite",
+        "moves": [
+          "Liquidation",
+          "Expanding Force",
+          "Ice Spinner",
+          "Psycho Cut"
+        ],
+        "name": "Starmie-Mega",
+        "nature": "Jolly",
+        "sps": {
+          "at": 32,
+          "df": 0,
+          "hp": 2,
+          "sa": 0,
+          "sd": 0,
+          "sp": 32
+        }
+      },
+      "species": "Starmie"
+    },
+    "Mega Steelix": {
+      "acceptedMoves": [],
+      "set": {
+        "item": "Steelixite",
+        "moves": [
+          "Heavy Slam",
+          "High Horsepower",
+          "Body Press",
+          "Rock Slide"
+        ],
+        "name": "Steelix-Mega",
+        "nature": "Brave",
+        "sps": {
+          "at": 32,
+          "df": 0,
+          "hp": 32,
+          "sa": 0,
+          "sd": 2,
+          "sp": 0
+        }
+      },
+      "species": "Steelix"
+    },
+    "Mega Swampert": {
+      "acceptedMoves": [],
+      "set": {
+        "item": "Swampertite",
+        "moves": [
+          "Wave Crash",
+          "Ice Punch",
+          "Earthquake",
+          "High Horsepower"
+        ],
+        "name": "Swampert-Mega",
+        "nature": "Adamant",
+        "sps": {
+          "at": 32,
+          "df": 0,
+          "hp": 2,
+          "sa": 0,
+          "sd": 0,
+          "sp": 32
+        }
+      },
+      "species": "Swampert"
+    },
+    "Mega Tyranitar": {
+      "acceptedMoves": [],
+      "set": {
+        "item": "Tyranitarite",
+        "moves": [
+          "Rock Slide",
+          "Knock Off",
+          "Low Kick",
+          "Ice Punch"
+        ],
+        "name": "Tyranitar-Mega",
+        "nature": "Jolly",
+        "sps": {
+          "at": 16,
+          "df": 0,
+          "hp": 18,
+          "sa": 0,
+          "sd": 0,
+          "sp": 32
+        }
+      },
+      "species": "Tyranitar"
+    },
+    "Mega Venusaur": {
+      "acceptedMoves": [],
+      "set": {
+        "item": "Venusaurite",
+        "moves": [
+          "Sludge Bomb",
+          "Giga Drain",
+          "Earth Power",
+          "Leaf Storm"
+        ],
+        "name": "Venusaur-Mega",
+        "nature": "Modest",
+        "sps": {
+          "at": 0,
+          "df": 0,
+          "hp": 2,
+          "sa": 32,
+          "sd": 0,
+          "sp": 32
+        }
+      },
+      "species": "Venusaur"
+    },
+    "Mega Victreebel": {
+      "acceptedMoves": [],
+      "set": {
+        "item": "Victreebelite",
+        "moves": [
+          "Sludge Bomb",
+          "Giga Drain",
+          "Leaf Storm",
+          "Weather Ball"
+        ],
+        "name": "Victreebel-Mega",
+        "nature": "Timid",
+        "sps": {
+          "at": 0,
+          "df": 0,
+          "hp": 32,
+          "sa": 2,
+          "sd": 0,
+          "sp": 32
+        }
+      },
+      "species": "Victreebel"
+    },
+    "Meowscarada": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Protean",
+        "item": "Choice Scarf",
+        "moves": [
+          "Flower Trick",
+          "Knock Off",
+          "Triple Axel",
+          "Low Kick"
+        ],
+        "name": "Meowscarada",
+        "nature": "Jolly",
+        "sps": {
+          "at": 32,
+          "df": 0,
+          "hp": 2,
+          "sa": 0,
+          "sd": 0,
+          "sp": 32
+        }
+      },
+      "species": "Meowscarada"
+    },
+    "Meowstic": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Prankster",
+        "item": "Light Clay",
+        "moves": [
+          "Expanding Force",
+          "Psychic",
+          "Thunderbolt",
+          "Energy Ball"
+        ],
+        "name": "Meowstic",
+        "nature": "Bold",
+        "sps": {
+          "at": 0,
+          "df": 32,
+          "hp": 32,
+          "sa": 0,
+          "sd": 2,
+          "sp": 0
+        }
+      },
+      "species": "Meowstic"
+    },
+    "Metagross": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Clear Body",
+        "item": "Life Orb",
+        "moves": [
+          "Psychic Fangs",
+          "Iron Head",
+          "Stomping Tantrum",
+          "Hammer Arm"
+        ],
+        "name": "Metagross",
+        "nature": "Adamant",
+        "sps": {
+          "at": 32,
+          "df": 0,
+          "hp": 32,
+          "sa": 0,
+          "sd": 2,
+          "sp": 0
+        }
+      },
+      "species": "Metagross"
+    },
+    "Milotic": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Competitive",
+        "item": "Leftovers",
+        "moves": [
+          "Scald",
+          "Ice Beam",
+          "Muddy Water",
+          "Icy Wind"
+        ],
+        "name": "Milotic",
+        "nature": "Calm",
+        "sps": {
+          "at": 0,
+          "df": 17,
+          "hp": 32,
+          "sa": 8,
+          "sd": 5,
+          "sp": 4
+        }
+      },
+      "species": "Milotic"
+    },
+    "Mimikyu": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Disguise",
+        "item": "Life Orb",
+        "moves": [
+          "Play Rough",
+          "Shadow Sneak",
+          "Shadow Claw",
+          "Drain Punch"
+        ],
+        "name": "Mimikyu",
+        "nature": "Adamant",
+        "sps": {
+          "at": 32,
+          "df": 0,
+          "hp": 2,
+          "sa": 0,
+          "sd": 0,
+          "sp": 32
+        }
+      },
+      "species": "Mimikyu"
+    },
+    "Morpeko": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Hunger Switch",
+        "item": "Focus Sash",
+        "moves": [
+          "Aura Wheel",
+          "Knock Off",
+          "Psychic Fangs",
+          "Stomping Tantrum"
+        ],
+        "name": "Morpeko",
+        "nature": "Jolly",
+        "sps": {
+          "at": 32,
+          "df": 0,
+          "hp": 2,
+          "sa": 0,
+          "sd": 0,
+          "sp": 32
+        }
+      },
+      "species": "Morpeko"
+    },
+    "Morpeko-Hangry": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Hunger Switch",
+        "item": "Focus Sash",
+        "moves": [
+          "Aura Wheel",
+          "Knock Off",
+          "Psychic Fangs",
+          "Stomping Tantrum"
+        ],
+        "name": "Morpeko",
+        "nature": "Jolly",
+        "sps": {
+          "at": 32,
+          "df": 0,
+          "hp": 2,
+          "sa": 0,
+          "sd": 0,
+          "sp": 32
+        }
+      },
+      "species": "Morpeko-Hangry"
+    },
+    "Mr. Mime": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Soundproof",
+        "item": "Sitrus Berry",
+        "moves": [
+          "Dazzling Gleam",
+          "Psychic",
+          "Expanding Force",
+          "Icy Wind"
+        ],
+        "name": "Mr. Mime",
+        "nature": "Bold",
+        "sps": {
+          "at": 0,
+          "df": 32,
+          "hp": 32,
+          "sa": 0,
+          "sd": 2,
+          "sp": 0
+        }
+      },
+      "species": "Mr. Mime"
+    },
+    "Mr. Rime": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Screen Cleaner",
+        "item": "Focus Sash",
+        "moves": [
+          "Freeze-Dry",
+          "Expanding Force",
+          "Blizzard",
+          "Psychic"
+        ],
+        "name": "Mr. Rime",
+        "nature": "Timid",
+        "sps": {
+          "at": 0,
+          "df": 0,
+          "hp": 2,
+          "sa": 32,
+          "sd": 0,
+          "sp": 32
+        }
+      },
+      "species": "Mr. Rime"
+    },
+    "Mudsdale": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Inner Focus",
+        "item": "Leftovers",
+        "moves": [
+          "High Horsepower",
+          "Rock Slide",
+          "Earthquake",
+          "Heavy Slam"
+        ],
+        "name": "Mudsdale",
+        "nature": "Brave",
+        "sps": {
+          "at": 32,
+          "df": 0,
+          "hp": 32,
+          "sa": 0,
+          "sd": 2,
+          "sp": 0
+        }
+      },
+      "species": "Mudsdale"
+    },
+    "Musharna": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Telepathy",
+        "item": "Sitrus Berry",
+        "moves": [
+          "Psychic",
+          "Expanding Force",
+          "Moonblast",
+          "Shadow Ball"
+        ],
+        "name": "Musharna",
+        "nature": "Relaxed",
+        "sps": {
+          "at": 0,
+          "df": 25,
+          "hp": 27,
+          "sa": 0,
+          "sd": 14,
+          "sp": 0
+        }
+      },
+      "species": "Musharna"
+    },
+    "Ninetales": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Drought",
+        "item": "Charcoal",
+        "moves": [
+          "Heat Wave",
+          "Solar Beam",
+          "Weather Ball",
+          "Scorching Sands"
+        ],
+        "name": "Ninetales",
+        "nature": "Timid",
+        "sps": {
+          "at": 0,
+          "df": 0,
+          "hp": 1,
+          "sa": 32,
+          "sd": 1,
+          "sp": 32
+        }
+      },
+      "species": "Ninetales"
+    },
+    "Ninetales-Alola": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Snow Warning",
+        "item": "Never-Melt Ice",
+        "moves": [
+          "Blizzard",
+          "Freeze-Dry",
+          "Moonblast",
+          "Icy Wind"
+        ],
+        "name": "Ninetales-Alola",
+        "nature": "Timid",
+        "sps": {
+          "at": 0,
+          "df": 0,
+          "hp": 1,
+          "sa": 32,
+          "sd": 1,
+          "sp": 32
+        }
+      },
+      "species": "Ninetales-Alola"
+    },
+    "Noivern": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Telepathy",
+        "item": "Focus Sash",
+        "moves": [
+          "Draco Meteor",
+          "Hurricane",
+          "Heat Wave",
+          "Dragon Pulse"
+        ],
+        "name": "Noivern",
+        "nature": "Timid",
+        "sps": {
+          "at": 0,
+          "df": 0,
+          "hp": 2,
+          "sa": 32,
+          "sd": 0,
+          "sp": 32
+        }
+      },
+      "species": "Noivern"
+    },
+    "Oranguru": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Inner Focus",
+        "item": "Colbur Berry",
+        "moves": [
+          "Psychic",
+          "Expanding Force",
+          "Foul Play",
+          "Thunderbolt"
+        ],
+        "name": "Oranguru",
+        "nature": "Relaxed",
+        "sps": {
+          "at": 0,
+          "df": 32,
+          "hp": 32,
+          "sa": 0,
+          "sd": 2,
+          "sp": 0
+        }
+      },
+      "species": "Oranguru"
+    },
+    "Orthworm": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Earth Eater",
+        "item": "Sitrus Berry",
+        "moves": [
+          "Body Press",
+          "Heavy Slam",
+          "High Horsepower",
+          "Rock Slide"
+        ],
+        "name": "Orthworm",
+        "nature": "Impish",
+        "sps": {
+          "at": 2,
+          "df": 32,
+          "hp": 32,
+          "sa": 0,
+          "sd": 0,
+          "sp": 0
+        }
+      },
+      "species": "Orthworm"
+    },
+    "Overqwil": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Intimidate",
+        "item": "Leftovers",
+        "moves": [
+          "Poison Jab",
+          "Liquidation",
+          "Crunch",
+          "Barb Barrage"
+        ],
+        "name": "Overqwil",
+        "nature": "Adamant",
+        "sps": {
+          "at": 32,
+          "df": 0,
+          "hp": 2,
+          "sa": 0,
+          "sd": 0,
+          "sp": 32
+        }
+      },
+      "species": "Overqwil"
+    },
+    "Palafin": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Zero to Hero",
+        "item": "Mystic Water",
+        "moves": [
+          "Wave Crash",
+          "Jet Punch",
+          "Flip Turn",
+          "Close Combat"
+        ],
+        "name": "Palafin",
+        "nature": "Jolly",
+        "sps": {
+          "at": 32,
+          "df": 0,
+          "hp": 2,
+          "sa": 0,
+          "sd": 0,
+          "sp": 32
+        }
+      },
+      "species": "Palafin"
+    },
+    "Palafin-Hero": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Zero to Hero",
+        "item": "Mystic Water",
+        "moves": [
+          "Wave Crash",
+          "Jet Punch",
+          "Flip Turn",
+          "Close Combat"
+        ],
+        "name": "Palafin",
+        "nature": "Jolly",
+        "sps": {
+          "at": 32,
+          "df": 0,
+          "hp": 2,
+          "sa": 0,
+          "sd": 0,
+          "sp": 32
+        }
+      },
+      "species": "Palafin-Hero"
+    },
+    "Pangoro": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Scrappy",
+        "item": "Life Orb",
+        "moves": [
+          "Close Combat",
+          "Darkest Lariat",
+          "Gunk Shot",
+          "Rock Slide"
+        ],
+        "name": "Pangoro",
+        "nature": "Adamant",
+        "sps": {
+          "at": 32,
+          "df": 0,
+          "hp": 32,
+          "sa": 0,
+          "sd": 2,
+          "sp": 0
+        }
+      },
+      "species": "Pangoro"
+    },
+    "Passimian": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Defiant",
+        "item": "Choice Scarf",
+        "moves": [
+          "Close Combat",
+          "Knock Off",
+          "Rock Slide",
+          "Drain Punch"
+        ],
+        "name": "Passimian",
+        "nature": "Jolly",
+        "sps": {
+          "at": 32,
+          "df": 0,
+          "hp": 2,
+          "sa": 0,
+          "sd": 0,
+          "sp": 32
+        }
+      },
+      "species": "Passimian"
+    },
+    "Pawmot": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Iron Fist",
+        "item": "Focus Sash",
+        "moves": [
+          "Close Combat",
+          "Double Shock",
+          "Ice Punch",
+          "Mach Punch"
+        ],
+        "name": "Pawmot",
+        "nature": "Jolly",
+        "sps": {
+          "at": 32,
+          "df": 0,
+          "hp": 2,
+          "sa": 0,
+          "sd": 0,
+          "sp": 32
+        }
+      },
+      "species": "Pawmot"
+    },
+    "Pelipper": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Drizzle",
+        "item": "Sitrus Berry",
+        "moves": [
+          "Hurricane",
+          "Weather Ball",
+          "Muddy Water",
+          "Ice Beam"
+        ],
+        "name": "Pelipper",
+        "nature": "Bold",
+        "sps": {
+          "at": 0,
+          "df": 10,
+          "hp": 32,
+          "sa": 17,
+          "sd": 7,
+          "sp": 0
+        }
+      },
+      "species": "Pelipper"
+    },
+    "Perrserker": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Steely Spirit",
+        "item": "Focus Sash",
+        "moves": [
+          "Iron Head",
+          "Close Combat",
+          "Knock Off",
+          "U-turn"
+        ],
+        "name": "Perrserker",
+        "nature": "Adamant",
+        "sps": {
+          "at": 32,
+          "df": 0,
+          "hp": 2,
+          "sa": 0,
+          "sd": 0,
+          "sp": 32
+        }
+      },
+      "species": "Perrserker"
+    },
+    "Persian-Alola": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Fur Coat",
+        "item": "Chople Berry",
+        "moves": [
+          "Snarl",
+          "Icy Wind",
+          "Foul Play",
+          "Knock Off"
+        ],
+        "name": "Persian-Alola",
+        "nature": "Timid",
+        "sps": {
+          "at": 0,
+          "df": 2,
+          "hp": 32,
+          "sa": 0,
+          "sd": 0,
+          "sp": 32
+        }
+      },
+      "species": "Persian-Alola"
+    },
+    "Pikachu": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Lightning Rod",
+        "item": "Light Ball",
+        "moves": [
+          "Volt Tackle",
+          "Nuzzle",
+          "Thunderbolt",
+          "Grass Knot"
+        ],
+        "name": "Pikachu",
+        "nature": "Jolly",
+        "sps": {
+          "at": 32,
+          "df": 0,
+          "hp": 2,
+          "sa": 0,
+          "sd": 0,
+          "sp": 32
+        }
+      },
+      "species": "Pikachu"
+    },
+    "Pincurchin": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Electric Surge",
+        "item": "Magnet",
+        "moves": [
+          "Rising Voltage",
+          "Sucker Punch",
+          "Scald",
+          "Muddy Water"
+        ],
+        "name": "Pincurchin",
+        "nature": "Quiet",
+        "sps": {
+          "at": 0,
+          "df": 0,
+          "hp": 32,
+          "sa": 32,
+          "sd": 2,
+          "sp": 0
+        }
+      },
+      "species": "Pincurchin"
+    },
+    "Politoed": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Drizzle",
+        "item": "Sitrus Berry",
+        "moves": [
+          "Weather Ball",
+          "Muddy Water",
+          "Ice Beam",
+          "Earth Power"
+        ],
+        "name": "Politoed",
+        "nature": "Calm",
+        "sps": {
+          "at": 0,
+          "df": 0,
+          "hp": 32,
+          "sa": 2,
+          "sd": 32,
+          "sp": 0
+        }
+      },
+      "species": "Politoed"
+    },
+    "Polteageist": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Weak Armor",
+        "item": "White Herb",
+        "moves": [
+          "Shadow Ball",
+          "Stored Power",
+          "Giga Drain",
+          "Psychic"
+        ],
+        "name": "Polteageist",
+        "nature": "Modest",
+        "sps": {
+          "at": 0,
+          "df": 0,
+          "hp": 2,
+          "sa": 32,
+          "sd": 0,
+          "sp": 32
+        }
+      },
+      "species": "Polteageist"
+    },
+    "Primarina": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Liquid Voice",
+        "item": "Mystic Water",
+        "moves": [
+          "Hyper Voice",
+          "Moonblast",
+          "Dazzling Gleam",
+          "Ice Beam"
+        ],
+        "name": "Primarina",
+        "nature": "Modest",
+        "sps": {
+          "at": 0,
+          "df": 0,
+          "hp": 32,
+          "sa": 32,
+          "sd": 2,
+          "sp": 0
+        }
+      },
+      "species": "Primarina"
+    },
+    "Quaquaval": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Moxie",
+        "item": "Life Orb",
+        "moves": [
+          "Close Combat",
+          "Aqua Step",
+          "Aqua Jet",
+          "Ice Spinner"
+        ],
+        "name": "Quaquaval",
+        "nature": "Jolly",
+        "sps": {
+          "at": 32,
+          "df": 0,
+          "hp": 1,
+          "sa": 0,
+          "sd": 1,
+          "sp": 32
+        }
+      },
+      "species": "Quaquaval"
+    },
+    "Raichu": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Lightning Rod",
+        "item": "Focus Sash",
+        "moves": [
+          "Thunderbolt",
+          "Nuzzle",
+          "Volt Switch",
+          "Electroweb"
+        ],
+        "name": "Raichu",
+        "nature": "Timid",
+        "sps": {
+          "at": 0,
+          "df": 0,
+          "hp": 2,
+          "sa": 32,
+          "sd": 0,
+          "sp": 32
+        }
+      },
+      "species": "Raichu"
+    },
+    "Raichu-Alola": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Surge Surfer",
+        "item": "Life Orb",
+        "moves": [
+          "Rising Voltage",
+          "Expanding Force",
+          "Grass Knot",
+          "Psychic"
+        ],
+        "name": "Raichu-Alola",
+        "nature": "Timid",
+        "sps": {
+          "at": 0,
+          "df": 0,
+          "hp": 2,
+          "sa": 32,
+          "sd": 0,
+          "sp": 32
+        }
+      },
+      "species": "Raichu-Alola"
+    },
+    "Rampardos": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Sheer Force",
+        "item": "Life Orb",
+        "moves": [
+          "Rock Slide",
+          "Crunch",
+          "Fire Punch",
+          "Head Smash"
+        ],
+        "name": "Rampardos",
+        "nature": "Brave",
+        "sps": {
+          "at": 32,
+          "df": 2,
+          "hp": 32,
+          "sa": 0,
+          "sd": 0,
+          "sp": 0
+        }
+      },
+      "species": "Rampardos"
+    },
+    "Reuniclus": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Magic Guard",
+        "item": "Life Orb",
+        "moves": [
+          "Expanding Force",
+          "Focus Blast",
+          "Shadow Ball",
+          "Energy Ball"
+        ],
+        "name": "Reuniclus",
+        "nature": "Quiet",
+        "sps": {
+          "at": 0,
+          "df": 2,
+          "hp": 32,
+          "sa": 32,
+          "sd": 0,
+          "sp": 0
+        }
+      },
+      "species": "Reuniclus"
+    },
+    "Rhyperior": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Solid Rock",
+        "item": "Life Orb",
+        "moves": [
+          "Rock Slide",
+          "High Horsepower",
+          "Earthquake",
+          "Ice Punch"
+        ],
+        "name": "Rhyperior",
+        "nature": "Adamant",
+        "sps": {
+          "at": 32,
+          "df": 0,
+          "hp": 32,
+          "sa": 0,
+          "sd": 2,
+          "sp": 0
+        }
+      },
+      "species": "Rhyperior"
+    },
+    "Rillaboom": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Grassy Surge",
+        "item": "Miracle Seed",
+        "moves": [
+          "Grassy Glide",
+          "Wood Hammer",
+          "High Horsepower",
+          "U-turn"
+        ],
+        "name": "Rillaboom",
+        "nature": "Adamant",
+        "sps": {
+          "at": 32,
+          "df": 0,
+          "hp": 32,
+          "sa": 0,
+          "sd": 2,
+          "sp": 0
+        }
+      },
+      "species": "Rillaboom"
+    },
+    "Roserade": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Poison Point",
+        "item": "Choice Scarf",
+        "moves": [
+          "Sludge Bomb",
+          "Energy Ball",
+          "Extrasensory",
+          "Weather Ball"
+        ],
+        "name": "Roserade",
+        "nature": "Modest",
+        "sps": {
+          "at": 0,
+          "df": 0,
+          "hp": 2,
+          "sa": 32,
+          "sd": 0,
+          "sp": 32
+        }
+      },
+      "species": "Roserade"
+    },
+    "Rotom-Frost": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Levitate",
+        "item": "Choice Scarf",
+        "moves": [
+          "Blizzard",
+          "Volt Switch",
+          "Thunderbolt",
+          "Electroweb"
+        ],
+        "name": "Rotom-Frost",
+        "nature": "Timid",
+        "sps": {
+          "at": 0,
+          "df": 0,
+          "hp": 2,
+          "sa": 32,
+          "sd": 0,
+          "sp": 32
+        }
+      },
+      "species": "Rotom-Frost"
+    },
+    "Rotom-Heat": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Levitate",
+        "item": "Choice Scarf",
+        "moves": [
+          "Overheat",
+          "Volt Switch",
+          "Discharge",
+          "Thunderbolt"
+        ],
+        "name": "Rotom-Heat",
+        "nature": "Timid",
+        "sps": {
+          "at": 0,
+          "df": 0,
+          "hp": 2,
+          "sa": 32,
+          "sd": 0,
+          "sp": 32
+        }
+      },
+      "species": "Rotom-Heat"
+    },
+    "Rotom-Mow": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Levitate",
+        "item": "Choice Scarf",
+        "moves": [
+          "Leaf Storm",
+          "Volt Switch",
+          "Thunderbolt",
+          "Electroweb"
+        ],
+        "name": "Rotom-Mow",
+        "nature": "Timid",
+        "sps": {
+          "at": 0,
+          "df": 0,
+          "hp": 2,
+          "sa": 32,
+          "sd": 0,
+          "sp": 32
+        }
+      },
+      "species": "Rotom-Mow"
+    },
+    "Rotom-Wash": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Levitate",
+        "item": "Choice Scarf",
+        "moves": [
+          "Hydro Pump",
+          "Thunderbolt",
+          "Volt Switch",
+          "Discharge"
+        ],
+        "name": "Rotom-Wash",
+        "nature": "Timid",
+        "sps": {
+          "at": 0,
+          "df": 0,
+          "hp": 2,
+          "sa": 32,
+          "sd": 0,
+          "sp": 32
+        }
+      },
+      "species": "Rotom-Wash"
+    },
+    "Runerigus": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Wandering Spirit",
+        "item": "Sitrus Berry",
+        "moves": [
+          "Body Press",
+          "Poltergeist",
+          "Earthquake",
+          "Rock Slide"
+        ],
+        "name": "Runerigus",
+        "nature": "Relaxed",
+        "sps": {
+          "at": 0,
+          "df": 32,
+          "hp": 32,
+          "sa": 0,
+          "sd": 2,
+          "sp": 0
+        }
+      },
+      "species": "Runerigus"
+    },
+    "Sableye": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Prankster",
+        "item": "Light Clay",
+        "moves": [
+          "Foul Play",
+          "Knock Off",
+          "Snarl",
+          "Icy Wind"
+        ],
+        "name": "Sableye",
+        "nature": "Bold",
+        "sps": {
+          "at": 0,
+          "df": 32,
+          "hp": 32,
+          "sa": 0,
+          "sd": 2,
+          "sp": 0
+        }
+      },
+      "species": "Sableye"
+    },
+    "Salamence": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Intimidate",
+        "item": "Choice Scarf",
+        "moves": [
+          "Draco Meteor",
+          "Flamethrower",
+          "Hydro Pump",
+          "Hurricane"
+        ],
+        "name": "Salamence",
+        "nature": "Modest",
+        "sps": {
+          "at": 0,
+          "df": 0,
+          "hp": 2,
+          "sa": 32,
+          "sd": 0,
+          "sp": 32
+        }
+      },
+      "species": "Salamence"
+    },
+    "Salazzle": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Corrosion",
+        "item": "Focus Sash",
+        "moves": [
+          "Sludge Bomb",
+          "Heat Wave",
+          "Overheat",
+          "Dragon Pulse"
+        ],
+        "name": "Salazzle",
+        "nature": "Timid",
+        "sps": {
+          "at": 0,
+          "df": 0,
+          "hp": 2,
+          "sa": 32,
+          "sd": 0,
+          "sp": 32
+        }
+      },
+      "species": "Salazzle"
+    },
+    "Samurott-Hisui": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Sharpness",
+        "item": "Life Orb",
+        "moves": [
+          "Sacred Sword",
+          "Aqua Cutter",
+          "Ceaseless Edge",
+          "Night Slash"
+        ],
+        "name": "Samurott-Hisui",
+        "nature": "Jolly",
+        "sps": {
+          "at": 32,
+          "df": 0,
+          "hp": 2,
+          "sa": 0,
+          "sd": 0,
+          "sp": 32
+        }
+      },
+      "species": "Samurott-Hisui"
+    },
+    "Sandaconda": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Sand Veil",
+        "item": "Leftovers",
+        "moves": [
+          "High Horsepower",
+          "Body Press",
+          "Rock Slide",
+          "Earthquake"
+        ],
+        "name": "Sandaconda",
+        "nature": "Careful",
+        "sps": {
+          "at": 2,
+          "df": 0,
+          "hp": 32,
+          "sa": 0,
+          "sd": 32,
+          "sp": 0
+        }
+      },
+      "species": "Sandaconda"
+    },
+    "Sceptile": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Unburden",
+        "item": "Psychic Seed",
+        "moves": [
+          "Earth Power",
+          "Leaf Storm",
+          "Dragon Pulse",
+          "Energy Ball"
+        ],
+        "name": "Sceptile",
+        "nature": "Modest",
+        "sps": {
+          "at": 0,
+          "df": 0,
+          "hp": 2,
+          "sa": 32,
+          "sd": 0,
+          "sp": 32
+        }
+      },
+      "species": "Sceptile"
+    },
+    "Scizor": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Technician",
+        "item": "Life Orb",
+        "moves": [
+          "Bullet Punch",
+          "Bug Bite",
+          "Close Combat",
+          "Dual Wingbeat"
+        ],
+        "name": "Scizor",
+        "nature": "Adamant",
+        "sps": {
+          "at": 32,
+          "df": 0,
+          "hp": 32,
+          "sa": 0,
+          "sd": 2,
+          "sp": 0
+        }
+      },
+      "species": "Scizor"
+    },
+    "Scolipede": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Speed Boost",
+        "item": "Life Orb",
+        "moves": [
+          "Poison Jab",
+          "Stomping Tantrum",
+          "Megahorn",
+          "Leech Life"
+        ],
+        "name": "Scolipede",
+        "nature": "Adamant",
+        "sps": {
+          "at": 32,
+          "df": 0,
+          "hp": 30,
+          "sa": 0,
+          "sd": 0,
+          "sp": 4
+        }
+      },
+      "species": "Scolipede"
+    },
+    "Scovillain": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Moody",
+        "item": "Sitrus Berry",
+        "moves": [
+          "Overheat",
+          "Flamethrower",
+          "Giga Drain",
+          "Leaf Storm"
+        ],
+        "name": "Scovillain",
+        "nature": "Bold",
+        "sps": {
+          "at": 0,
+          "df": 32,
+          "hp": 32,
+          "sa": 0,
+          "sd": 2,
+          "sp": 0
+        }
+      },
+      "species": "Scovillain"
+    },
+    "Scrafty": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Intimidate",
+        "item": "Sitrus Berry",
+        "moves": [
+          "Knock Off",
+          "Close Combat",
+          "Drain Punch",
+          "Rock Slide"
+        ],
+        "name": "Scrafty",
+        "nature": "Adamant",
+        "sps": {
+          "at": 32,
+          "df": 0,
+          "hp": 32,
+          "sa": 0,
+          "sd": 2,
+          "sp": 0
+        }
+      },
+      "species": "Scrafty"
+    },
+    "Serperior": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Contrary",
+        "item": "Leftovers",
+        "moves": [
+          "Leaf Storm",
+          "Dragon Pulse",
+          "Giga Drain",
+          "Mirror Coat"
+        ],
+        "name": "Serperior",
+        "nature": "Timid",
+        "sps": {
+          "at": 0,
+          "df": 0,
+          "hp": 2,
+          "sa": 32,
+          "sd": 0,
+          "sp": 32
+        }
+      },
+      "species": "Serperior"
+    },
+    "Sinistcha": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Hospitality",
+        "item": "Sitrus Berry",
+        "moves": [
+          "Matcha Gotcha",
+          "Shadow Ball",
+          "Scald",
+          "Foul Play"
+        ],
+        "name": "Sinistcha",
+        "nature": "Bold",
+        "sps": {
+          "at": 0,
+          "df": 14,
+          "hp": 29,
+          "sa": 0,
+          "sd": 23,
+          "sp": 0
+        }
+      },
+      "species": "Sinistcha"
+    },
+    "Sirfetch'd": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Scrappy",
+        "item": "Leek",
+        "moves": [
+          "Close Combat",
+          "Meteor Assault",
+          "Leaf Blade",
+          "Night Slash"
+        ],
+        "name": "Sirfetch'd",
+        "nature": "Brave",
+        "sps": {
+          "at": 32,
+          "df": 0,
+          "hp": 32,
+          "sa": 0,
+          "sd": 2,
+          "sp": 0
+        }
+      },
+      "species": "Sirfetch'd"
+    },
+    "Skarmory": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Sturdy",
+        "item": "Leftovers",
+        "moves": [
+          "Body Press",
+          "Brave Bird",
+          "Iron Head",
+          "Drill Peck"
+        ],
+        "name": "Skarmory",
+        "nature": "Impish",
+        "sps": {
+          "at": 0,
+          "df": 30,
+          "hp": 32,
+          "sa": 0,
+          "sd": 4,
+          "sp": 0
+        }
+      },
+      "species": "Skarmory"
+    },
+    "Skeledirge": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Unaware",
+        "item": "Leftovers",
+        "moves": [
+          "Torch Song",
+          "Shadow Ball",
+          "Earth Power",
+          "Heat Wave"
+        ],
+        "name": "Skeledirge",
+        "nature": "Modest",
+        "sps": {
+          "at": 0,
+          "df": 0,
+          "hp": 32,
+          "sa": 32,
+          "sd": 2,
+          "sp": 0
+        }
+      },
+      "species": "Skeledirge"
+    },
+    "Slowbro": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Regenerator",
+        "item": "Leftovers",
+        "moves": [
+          "Scald",
+          "Psychic",
+          "Expanding Force",
+          "Ice Beam"
+        ],
+        "name": "Slowbro",
+        "nature": "Quiet",
+        "sps": {
+          "at": 0,
+          "df": 0,
+          "hp": 32,
+          "sa": 32,
+          "sd": 2,
+          "sp": 0
+        }
+      },
+      "species": "Slowbro"
+    },
+    "Slowbro-Galar": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Quick Draw",
+        "item": "Quick Claw",
+        "moves": [
+          "Shell Side Arm",
+          "Expanding Force",
+          "Focus Blast",
+          "Fire Blast"
+        ],
+        "name": "Slowbro-Galar",
+        "nature": "Quiet",
+        "sps": {
+          "at": 0,
+          "df": 3,
+          "hp": 31,
+          "sa": 32,
+          "sd": 0,
+          "sp": 0
+        }
+      },
+      "species": "Slowbro-Galar"
+    },
+    "Slowking": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Regenerator",
+        "item": "Life Orb",
+        "moves": [
+          "Scald",
+          "Expanding Force",
+          "Psychic",
+          "Flamethrower"
+        ],
+        "name": "Slowking",
+        "nature": "Quiet",
+        "sps": {
+          "at": 0,
+          "df": 5,
+          "hp": 29,
+          "sa": 32,
+          "sd": 0,
+          "sp": 0
+        }
+      },
+      "species": "Slowking"
+    },
+    "Slowking-Galar": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Regenerator",
+        "item": "Sitrus Berry",
+        "moves": [
+          "Sludge Bomb",
+          "Psychic",
+          "Expanding Force",
+          "Flamethrower"
+        ],
+        "name": "Slowking-Galar",
+        "nature": "Quiet",
+        "sps": {
+          "at": 0,
+          "df": 0,
+          "hp": 32,
+          "sa": 32,
+          "sd": 2,
+          "sp": 0
+        }
+      },
+      "species": "Slowking-Galar"
+    },
+    "Slurpuff": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Unburden",
+        "item": "Psychic Seed",
+        "moves": [
+          "Dazzling Gleam",
+          "Flamethrower",
+          "Draining Kiss",
+          "Thunderbolt"
+        ],
+        "name": "Slurpuff",
+        "nature": "Timid",
+        "sps": {
+          "at": 0,
+          "df": 0,
+          "hp": 32,
+          "sa": 2,
+          "sd": 0,
+          "sp": 32
+        }
+      },
+      "species": "Slurpuff"
+    },
+    "Sneasler": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Unburden",
+        "item": "Psychic Seed",
+        "moves": [
+          "Close Combat",
+          "Dire Claw",
+          "Rock Slide",
+          "Throat Chop"
+        ],
+        "name": "Sneasler",
+        "nature": "Adamant",
+        "sps": {
+          "at": 32,
+          "df": 0,
+          "hp": 2,
+          "sa": 0,
+          "sd": 0,
+          "sp": 32
+        }
+      },
+      "species": "Sneasler"
+    },
+    "Snorlax": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Thick Fat",
+        "item": "Leftovers",
+        "moves": [
+          "Body Press",
+          "Body Slam",
+          "High Horsepower",
+          "Smack Down"
+        ],
+        "name": "Snorlax",
+        "nature": "Relaxed",
+        "sps": {
+          "at": 0,
+          "df": 32,
+          "hp": 32,
+          "sa": 0,
+          "sd": 2,
+          "sp": 0
+        }
+      },
+      "species": "Snorlax"
+    },
+    "Spiritomb": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Infiltrator",
+        "item": "Sitrus Berry",
+        "moves": [
+          "Snarl",
+          "Foul Play",
+          "Dark Pulse",
+          "Shadow Ball"
+        ],
+        "name": "Spiritomb",
+        "nature": "Sassy",
+        "sps": {
+          "at": 0,
+          "df": 22,
+          "hp": 32,
+          "sa": 0,
+          "sd": 12,
+          "sp": 0
+        }
+      },
+      "species": "Spiritomb"
+    },
+    "Squawkabilly": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Intimidate",
+        "item": "Choice Scarf",
+        "moves": [
+          "Final Gambit",
+          "Brave Bird",
+          "U-turn",
+          "Foul Play"
+        ],
+        "name": "Squawkabilly",
+        "nature": "Jolly",
+        "sps": {
+          "at": 2,
+          "df": 0,
+          "hp": 32,
+          "sa": 0,
+          "sd": 0,
+          "sp": 32
+        }
+      },
+      "species": "Squawkabilly"
+    },
+    "Staraptor": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Intimidate",
+        "item": "Choice Scarf",
+        "moves": [
+          "Final Gambit",
+          "U-turn",
+          "Close Combat",
+          "Brave Bird"
+        ],
+        "name": "Staraptor",
+        "nature": "Jolly",
+        "sps": {
+          "at": 2,
+          "df": 0,
+          "hp": 32,
+          "sa": 0,
+          "sd": 0,
+          "sp": 32
+        }
+      },
+      "species": "Staraptor"
+    },
+    "Starmie": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Natural Cure",
+        "item": "Focus Sash",
+        "moves": [
+          "Ice Beam",
+          "Expanding Force",
+          "Scald",
+          "Psychic"
+        ],
+        "name": "Starmie",
+        "nature": "Timid",
+        "sps": {
+          "at": 0,
+          "df": 0,
+          "hp": 2,
+          "sa": 32,
+          "sd": 0,
+          "sp": 32
+        }
+      },
+      "species": "Starmie"
+    },
+    "Steelix": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Sturdy",
+        "item": "Life Orb",
+        "moves": [
+          "Body Press",
+          "Rock Slide",
+          "Earthquake",
+          "Heavy Slam"
+        ],
+        "name": "Steelix",
+        "nature": "Relaxed",
+        "sps": {
+          "at": 2,
+          "df": 32,
+          "hp": 32,
+          "sa": 0,
+          "sd": 0,
+          "sp": 0
+        }
+      },
+      "species": "Steelix"
+    },
+    "Stunfisk": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Sand Veil",
+        "item": "Life Orb",
+        "moves": [
+          "Earth Power",
+          "Thunderbolt",
+          "Sludge Bomb",
+          "Muddy Water"
+        ],
+        "name": "Stunfisk",
+        "nature": "Quiet",
+        "sps": {
+          "at": 0,
+          "df": 0,
+          "hp": 32,
+          "sa": 32,
+          "sd": 2,
+          "sp": 0
+        }
+      },
+      "species": "Stunfisk"
+    },
+    "Swalot": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Liquid Ooze",
+        "item": "Leftovers",
+        "moves": [
+          "Body Press",
+          "Shadow Ball",
+          "Ice Beam",
+          "Giga Drain"
+        ],
+        "name": "Swalot",
+        "nature": "Sassy",
+        "sps": {
+          "at": 0,
+          "df": 32,
+          "hp": 2,
+          "sa": 0,
+          "sd": 32,
+          "sp": 0
+        }
+      },
+      "species": "Swalot"
+    },
+    "Swampert": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Torrent",
+        "item": "Life Orb",
+        "moves": [
+          "Earth Power",
+          "Ice Beam",
+          "Hydro Pump",
+          "Sludge Bomb"
+        ],
+        "name": "Swampert",
+        "nature": "Modest",
+        "sps": {
+          "at": 0,
+          "df": 0,
+          "hp": 32,
+          "sa": 32,
+          "sd": 2,
+          "sp": 0
+        }
+      },
+      "species": "Swampert"
+    },
+    "Sylveon": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Pixilate",
+        "item": "Fairy Feather",
+        "moves": [
+          "Hyper Voice",
+          "Hyper Beam",
+          "Quick Attack",
+          "Moonblast"
+        ],
+        "name": "Sylveon",
+        "nature": "Modest",
+        "sps": {
+          "at": 0,
+          "df": 2,
+          "hp": 32,
+          "sa": 32,
+          "sd": 0,
+          "sp": 0
+        }
+      },
+      "species": "Sylveon"
+    },
+    "Talonflame": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Gale Wings",
+        "item": "Sharp Beak",
+        "moves": [
+          "Flare Blitz",
+          "Brave Bird",
+          "Dual Wingbeat",
+          "Acrobatics"
+        ],
+        "name": "Talonflame",
+        "nature": "Jolly",
+        "sps": {
+          "at": 32,
+          "df": 0,
+          "hp": 2,
+          "sa": 0,
+          "sd": 0,
+          "sp": 32
+        }
+      },
+      "species": "Talonflame"
+    },
+    "Tauros-Paldea-Aqua": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Intimidate",
+        "item": "Life Orb",
+        "moves": [
+          "Close Combat",
+          "Aqua Jet",
+          "Raging Bull",
+          "Wave Crash"
+        ],
+        "name": "Tauros-Paldea-Aqua",
+        "nature": "Jolly",
+        "sps": {
+          "at": 32,
+          "df": 0,
+          "hp": 1,
+          "sa": 0,
+          "sd": 1,
+          "sp": 32
+        }
+      },
+      "species": "Tauros-Paldea-Aqua"
+    },
+    "Tauros-Paldea-Blaze": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Intimidate",
+        "item": "White Herb",
+        "moves": [
+          "Close Combat",
+          "Raging Bull",
+          "Rock Slide",
+          "Flare Blitz"
+        ],
+        "name": "Tauros-Paldea-Blaze",
+        "nature": "Jolly",
+        "sps": {
+          "at": 32,
+          "df": 0,
+          "hp": 2,
+          "sa": 0,
+          "sd": 0,
+          "sp": 32
+        }
+      },
+      "species": "Tauros-Paldea-Blaze"
+    },
+    "Thievul": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Unburden",
+        "item": "Psychic Seed",
+        "moves": [
+          "Snarl",
+          "Foul Play",
+          "Dark Pulse",
+          "Beat Up"
+        ],
+        "name": "Thievul",
+        "nature": "Modest",
+        "sps": {
+          "at": 0,
+          "df": 0,
+          "hp": 2,
+          "sa": 32,
+          "sd": 0,
+          "sp": 32
+        }
+      },
+      "species": "Thievul"
+    },
+    "Tinkaton": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Mold Breaker",
+        "item": "Sitrus Berry",
+        "moves": [
+          "Gigaton Hammer",
+          "Play Rough",
+          "Knock Off",
+          "Rock Slide"
+        ],
+        "name": "Tinkaton",
+        "nature": "Jolly",
+        "sps": {
+          "at": 32,
+          "df": 0,
+          "hp": 1,
+          "sa": 0,
+          "sd": 1,
+          "sp": 32
+        }
+      },
+      "species": "Tinkaton"
+    },
+    "Torkoal": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Drought",
+        "item": "Charcoal",
+        "moves": [
+          "Eruption",
+          "Weather Ball",
+          "Earth Power",
+          "Heat Wave"
+        ],
+        "name": "Torkoal",
+        "nature": "Quiet",
+        "sps": {
+          "at": 0,
+          "df": 0,
+          "hp": 32,
+          "sa": 32,
+          "sd": 2,
+          "sp": 0
+        }
+      },
+      "species": "Torkoal"
+    },
+    "Torterra": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Shell Armor",
+        "item": "White Herb",
+        "moves": [
+          "Wood Hammer",
+          "Headlong Rush",
+          "Earthquake",
+          "Rock Slide"
+        ],
+        "name": "Torterra",
+        "nature": "Adamant",
+        "sps": {
+          "at": 32,
+          "df": 0,
+          "hp": 2,
+          "sa": 0,
+          "sd": 0,
+          "sp": 32
+        }
+      },
+      "species": "Torterra"
+    },
+    "Toucannon": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Skill Link",
+        "item": "Life Orb",
+        "moves": [
+          "Rock Blast",
+          "Beak Blast",
+          "Bullet Seed",
+          "Knock Off"
+        ],
+        "name": "Toucannon",
+        "nature": "Adamant",
+        "sps": {
+          "at": 32,
+          "df": 0,
+          "hp": 32,
+          "sa": 0,
+          "sd": 2,
+          "sp": 0
+        }
+      },
+      "species": "Toucannon"
+    },
+    "Toxapex": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Regenerator",
+        "item": "Leftovers",
+        "moves": [
+          "Infestation",
+          "Chilling Water",
+          "Liquidation",
+          "Icy Wind"
+        ],
+        "name": "Toxapex",
+        "nature": "Bold",
+        "sps": {
+          "at": 0,
+          "df": 18,
+          "hp": 32,
+          "sa": 0,
+          "sd": 16,
+          "sp": 0
+        }
+      },
+      "species": "Toxapex"
+    },
+    "Toxicroak": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Dry Skin",
+        "item": "Focus Sash",
+        "moves": [
+          "Close Combat",
+          "Poison Jab",
+          "Sucker Punch",
+          "Gunk Shot"
+        ],
+        "name": "Toxicroak",
+        "nature": "Jolly",
+        "sps": {
+          "at": 32,
+          "df": 0,
+          "hp": 2,
+          "sa": 0,
+          "sd": 0,
+          "sp": 32
+        }
+      },
+      "species": "Toxicroak"
+    },
+    "Toxtricity": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Punk Rock",
+        "item": "Life Orb",
+        "moves": [
+          "Overdrive",
+          "Sludge Bomb",
+          "Boomburst",
+          "Volt Switch"
+        ],
+        "name": "Toxtricity",
+        "nature": "Timid",
+        "sps": {
+          "at": 0,
+          "df": 0,
+          "hp": 2,
+          "sa": 32,
+          "sd": 0,
+          "sp": 32
+        }
+      },
+      "species": "Toxtricity"
+    },
+    "Trevenant": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Harvest",
+        "item": "Sitrus Berry",
+        "moves": [
+          "Wood Hammer",
+          "Poltergeist",
+          "Horn Leech",
+          "Phantom Force"
+        ],
+        "name": "Trevenant",
+        "nature": "Brave",
+        "sps": {
+          "at": 32,
+          "df": 2,
+          "hp": 32,
+          "sa": 0,
+          "sd": 0,
+          "sp": 0
+        }
+      },
+      "species": "Trevenant"
+    },
+    "Tsareena": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Queenly Majesty",
+        "item": "Wide Lens",
+        "moves": [
+          "Triple Axel",
+          "Power Whip",
+          "Low Kick",
+          "Zen Headbutt"
+        ],
+        "name": "Tsareena",
+        "nature": "Jolly",
+        "sps": {
+          "at": 32,
+          "df": 0,
+          "hp": 2,
+          "sa": 0,
+          "sd": 0,
+          "sp": 32
+        }
+      },
+      "species": "Tsareena"
+    },
+    "Typhlosion": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Flash Fire",
+        "item": "Choice Scarf",
+        "moves": [
+          "Eruption",
+          "Heat Wave",
+          "Scorching Sands",
+          "Shadow Ball"
+        ],
+        "name": "Typhlosion",
+        "nature": "Modest",
+        "sps": {
+          "at": 0,
+          "df": 0,
+          "hp": 2,
+          "sa": 32,
+          "sd": 0,
+          "sp": 32
+        }
+      },
+      "species": "Typhlosion"
+    },
+    "Typhlosion-Hisui": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Frisk",
+        "item": "Choice Scarf",
+        "moves": [
+          "Eruption",
+          "Shadow Ball",
+          "Heat Wave",
+          "Extrasensory"
+        ],
+        "name": "Typhlosion-Hisui",
+        "nature": "Modest",
+        "sps": {
+          "at": 0,
+          "df": 0,
+          "hp": 2,
+          "sa": 32,
+          "sd": 0,
+          "sp": 32
+        }
+      },
+      "species": "Typhlosion-Hisui"
+    },
+    "Tyranitar": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Sand Stream",
+        "item": "Chople Berry",
+        "moves": [
+          "Rock Slide",
+          "Knock Off",
+          "Low Kick",
+          "Ice Punch"
+        ],
+        "name": "Tyranitar",
+        "nature": "Jolly",
+        "sps": {
+          "at": 32,
+          "df": 0,
+          "hp": 2,
+          "sa": 0,
+          "sd": 0,
+          "sp": 32
+        }
+      },
+      "species": "Tyranitar"
+    },
+    "Tyrantrum": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Strong Jaw",
+        "item": "Choice Scarf",
+        "moves": [
+          "Ice Fang",
+          "Crunch",
+          "Psychic Fangs",
+          "Head Smash"
+        ],
+        "name": "Tyrantrum",
+        "nature": "Jolly",
+        "sps": {
+          "at": 32,
+          "df": 0,
+          "hp": 2,
+          "sa": 0,
+          "sd": 0,
+          "sp": 32
+        }
+      },
+      "species": "Tyrantrum"
+    },
+    "Umbreon": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Inner Focus",
+        "item": "Leftovers",
+        "moves": [
+          "Foul Play",
+          "Snarl",
+          "Psychic",
+          "Stored Power"
+        ],
+        "name": "Umbreon",
+        "nature": "Bold",
+        "sps": {
+          "at": 0,
+          "df": 32,
+          "hp": 32,
+          "sa": 0,
+          "sd": 2,
+          "sp": 0
+        }
+      },
+      "species": "Umbreon"
+    },
+    "Vanilluxe": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Snow Warning",
+        "item": "Choice Scarf",
+        "moves": [
+          "Blizzard",
+          "Freeze-Dry",
+          "Flash Cannon",
+          "Weather Ball"
+        ],
+        "name": "Vanilluxe",
+        "nature": "Timid",
+        "sps": {
+          "at": 0,
+          "df": 0,
+          "hp": 2,
+          "sa": 32,
+          "sd": 0,
+          "sp": 32
+        }
+      },
+      "species": "Vanilluxe"
+    },
+    "Vaporeon": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Water Absorb",
+        "item": "Leftovers",
+        "moves": [
+          "Scald",
+          "Ice Beam",
+          "Muddy Water",
+          "Icy Wind"
+        ],
+        "name": "Vaporeon",
+        "nature": "Bold",
+        "sps": {
+          "at": 0,
+          "df": 32,
+          "hp": 32,
+          "sa": 0,
+          "sd": 1,
+          "sp": 1
+        }
+      },
+      "species": "Vaporeon"
+    },
+    "Venusaur": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Chlorophyll",
+        "item": "Focus Sash",
+        "moves": [
+          "Sludge Bomb",
+          "Leaf Storm",
+          "Earth Power",
+          "Giga Drain"
+        ],
+        "name": "Venusaur",
+        "nature": "Modest",
+        "sps": {
+          "at": 0,
+          "df": 0,
+          "hp": 2,
+          "sa": 32,
+          "sd": 0,
+          "sp": 32
+        }
+      },
+      "species": "Venusaur"
+    },
+    "Vileplume": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Chlorophyll",
+        "item": "Focus Sash",
+        "moves": [
+          "Sludge Bomb",
+          "Leaf Storm",
+          "Weather Ball",
+          "Giga Drain"
+        ],
+        "name": "Vileplume",
+        "nature": "Timid",
+        "sps": {
+          "at": 0,
+          "df": 0,
+          "hp": 2,
+          "sa": 32,
+          "sd": 0,
+          "sp": 32
+        }
+      },
+      "species": "Vileplume"
+    },
+    "Vivillon": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Compound Eyes",
+        "item": "Focus Sash",
+        "moves": [
+          "Hurricane",
+          "Pollen Puff",
+          "Struggle Bug",
+          "Bug Buzz"
+        ],
+        "name": "Vivillon",
+        "nature": "Timid",
+        "sps": {
+          "at": 0,
+          "df": 0,
+          "hp": 2,
+          "sa": 32,
+          "sd": 0,
+          "sp": 32
+        }
+      },
+      "species": "Vivillon"
+    },
+    "Volcarona": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Flame Body",
+        "item": "Grassy Seed",
+        "moves": [
+          "Overheat",
+          "Giga Drain",
+          "Bug Buzz",
+          "Heat Wave"
+        ],
+        "name": "Volcarona",
+        "nature": "Modest",
+        "sps": {
+          "at": 0,
+          "df": 4,
+          "hp": 32,
+          "sa": 5,
+          "sd": 1,
+          "sp": 24
+        }
+      },
+      "species": "Volcarona"
+    },
+    "Weavile": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Pickpocket",
+        "item": "Focus Sash",
+        "moves": [
+          "Knock Off",
+          "Triple Axel",
+          "Low Kick",
+          "Ice Spinner"
+        ],
+        "name": "Weavile",
+        "nature": "Jolly",
+        "sps": {
+          "at": 32,
+          "df": 0,
+          "hp": 2,
+          "sa": 0,
+          "sd": 0,
+          "sp": 32
+        }
+      },
+      "species": "Weavile"
+    },
+    "Whimsicott": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Prankster",
+        "item": "Fairy Feather",
+        "moves": [
+          "Moonblast",
+          "Energy Ball",
+          "Psychic",
+          "Dazzling Gleam"
+        ],
+        "name": "Whimsicott",
+        "nature": "Timid",
+        "sps": {
+          "at": 0,
+          "df": 0,
+          "hp": 2,
+          "sa": 32,
+          "sd": 0,
+          "sp": 32
+        }
+      },
+      "species": "Whimsicott"
+    },
+    "Wigglytuff": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Competitive",
+        "item": "Life Orb",
+        "moves": [
+          "Moonblast",
+          "Flamethrower",
+          "Ice Beam",
+          "Thunderbolt"
+        ],
+        "name": "Wigglytuff",
+        "nature": "Modest",
+        "sps": {
+          "at": 0,
+          "df": 0,
+          "hp": 32,
+          "sa": 32,
+          "sd": 2,
+          "sp": 0
+        }
+      },
+      "species": "Wigglytuff"
+    },
+    "Wyrdeer": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Intimidate",
+        "item": "Sitrus Berry",
+        "moves": [
+          "Psyshield Bash",
+          "Earth Power",
+          "Psychic",
+          "Expanding Force"
+        ],
+        "name": "Wyrdeer",
+        "nature": "Sassy",
+        "sps": {
+          "at": 0,
+          "df": 2,
+          "hp": 32,
+          "sa": 0,
+          "sd": 32,
+          "sp": 0
+        }
+      },
+      "species": "Wyrdeer"
+    },
+    "Zoroark": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Illusion",
+        "item": "Focus Sash",
+        "moves": [
+          "Snarl",
+          "Flamethrower",
+          "Dark Pulse",
+          "Sludge Bomb"
+        ],
+        "name": "Zoroark",
+        "nature": "Timid",
+        "sps": {
+          "at": 0,
+          "df": 0,
+          "hp": 2,
+          "sa": 32,
+          "sd": 0,
+          "sp": 32
+        }
+      },
+      "species": "Zoroark"
+    },
+    "Zoroark-Hisui": {
+      "acceptedMoves": [],
+      "set": {
+        "ability": "Illusion",
+        "item": "Focus Sash",
+        "moves": [
+          "Hyper Voice",
+          "Shadow Ball",
+          "Bitter Malice",
+          "Flamethrower"
+        ],
+        "name": "Zoroark-Hisui",
+        "nature": "Timid",
+        "sps": {
+          "at": 0,
+          "df": 0,
+          "hp": 2,
+          "sa": 32,
+          "sd": 0,
+          "sp": 32
+        }
+      },
+      "species": "Zoroark-Hisui"
+    }
+  },
+  "source": {
+    "battles": 1063949,
+    "cutoff": 1500,
+    "format": "gen9championsvgc2026regmc",
+    "ladder": "Bo1",
+    "month": "2026-11"
+  }
+}

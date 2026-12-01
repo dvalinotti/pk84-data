@@ -1,0 +1,17 @@
+{
+  "format": 1,
+  "month": "2026-11",
+  "revision": 1,
+  "files": {
+    "readyMade": {
+      "sha256": "f4ea1fd6952d8be1688dd9c7559594a66850cde04a3ab9eee060c8657a150030",
+      "bytes": 158108
+    },
+    "usage": {
+      "sha256": "7cd062427464081f40327ed30cb5ec1d713b300d5c276971c7fa368c3d7f86b5",
+      "bytes": 638598
+    }
+  },
+  "publishedAt": "2026-12-01T22:51:55.170Z",
+  "commit": "6eb4122da3715173b7eee4f5950d6a801ad399c6"
+}
